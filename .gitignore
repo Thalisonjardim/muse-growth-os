@@ -1,0 +1,14 @@
+# Nunca publicar segredos no GitHub
+.env
+.env.*
+*.env
+credentials.json
+*credentials*
+*secret*
+*token*
+*.pem
+*.key
+id_rsa*
+id_ed25519
+.DS_Store
+node_modules/

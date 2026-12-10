@@ -1,0 +1,74 @@
+# Conectores: o que é cada um, para que serve e o que acontece se não conectar
+
+## Como ler este guia
+
+Um conector é uma ligação entre o painel e uma ferramenta de fora. Cada conector aqui tem três coisas, explicadas com palavras simples: o que é, para que serve e o que acontece se não conectar. Sem palavra difícil.
+
+A regra principal, em poucas palavras:
+
+- A Muse, sem conectar nada de fora, já publica no Instagram, no Facebook e em tudo que é da Meta. É só conectar a conta da Meta na Muse.
+- TikTok, LinkedIn, YouTube e outras redes fora da Meta precisam de um agendador, que é uma ferramenta externa que publica por você.
+- O agendador pode ser trocado: mLabs, WoopSocial ou outro. O mLabs é opcional, não é obrigatório.
+
+## 1. Instagram e Facebook (Meta): o que a Muse já faz sozinha
+
+- **O que é:** a ligação da Muse com o Instagram e o Facebook. É a ligação com a Meta, a empresa dona das duas redes.
+- **Para que serve:** publicar e agendar posts, carrosséis, reels e stories no Instagram e no Facebook, direto pelo painel, sem ferramenta externa.
+- **O que acontece se não conectar:** o painel não publica em nenhuma rede. É o primeiro conector a ligar.
+- **Como conectar:** pela conexão da Meta na Muse, com a conta do Instagram e a Página do Facebook da marca.
+
+## 2. Agendador: mLabs, WoopSocial ou outro
+
+- **O que é:** o agendador é a ferramenta externa que publica nas redes fora da Meta. Ele recebe o post aprovado do painel e publica no TikTok, no LinkedIn, no YouTube e nas outras redes fora da Meta.
+- **Para que serve:** publicar e agendar nas redes que a Muse não alcança sozinha.
+- **O que acontece se não conectar:** Instagram e Facebook continuam publicando normalmente. TikTok, LinkedIn, YouTube e as outras redes fora da Meta ficam como pendentes no painel, sem fingir que publicaram.
+- **Opções:**
+  - **mLabs:** usado na conta profissional da Neo. Conecta por MCP, em `https://mcp.mlabs.io/mcp`. É pago e é opcional, não é obrigatório.
+  - **WoopSocial (woopsocial.com):** ferramenta gratuita para agendar e publicar posts, usada pelo dono na conta pessoal dele. O plano free tem 2 contas e posts ilimitados, e cobre 9 redes, incluindo Instagram, Facebook, TikTok e LinkedIn. Conecta por MCP em `https://api.woopsocial.com/mcp`.
+  - **Outro:** qualquer agendador que receba o post aprovado com imagens e legenda e devolva o estado e o link da publicação.
+- **Como conectar:** o mLabs conecta pelo fluxo da Muse para o servidor MCP. O WoopSocial conecta pelo servidor MCP dele. Outro agendador conecta do jeito que ele oferecer, e a forma precisa ser verificada na instalação.
+
+## 3. Meta Ads e Business Manager: os anúncios pagos
+
+- **O que é:** a ligação com o Gerenciador de Negócios da Meta, onde ficam as contas de anúncio. É o lugar onde a marca cria os anúncios pagos do Instagram e do Facebook.
+- **Para que serve:** mostrar os números dos anúncios na aba Tráfego Pago: quanto foi gasto, quantas pessoas viram e quantos cliques teve.
+- **O que acontece se não conectar:** a aba Tráfego Pago fica sem dados. O resto do painel funciona normalmente.
+- **Como conectar:** pela conexão do Business Manager na Muse, com a conta de anúncios da marca.
+
+## 4. ClickUp ou Trello: as tarefas e os roteiros
+
+- **O que é:** o ClickUp é uma ferramenta para organizar tarefas em listas. O Trello faz o mesmo, de um jeito parecido. É onde as ideias e os roteiros podem viver como tarefas.
+- **Para que serve:** trazer ideias, roteiros e vídeos que estão como tarefas no ClickUp ou no Trello para a aba Ideias, para aprovar. E mandar as ideias que vão para a Esteira de gravação de volta como tarefas, marcando quem vai gravar.
+- **O que acontece se não conectar:** o painel funciona sem ele. As ideias só entram pelo formulário da aba Ideias, e as tarefas de gravação não são criadas fora do painel.
+- **Como conectar:** o ClickUp conecta com um código pessoal, gerado no ClickUp em avatar, Settings, Apps, API Token, Generate. O código entra só pelo cartão seguro da Muse, nunca no chat. O Trello conecta do jeito que ele oferecer, e a forma precisa ser verificada na instalação.
+- **Exemplo de conector construído:** ver `CONECTOR-CLICKUP-EXEMPLO.md` nesta pasta.
+
+## 5. WordPress: o blog
+
+- **O que é:** o WordPress é o sistema do blog da marca. É onde os textos longos do blog ficam publicados.
+- **Para que serve:** publicar as notícias do Radar como posts do blog, com capa e texto em estilo de blog, e depois mandar as redes para lerem o blog.
+- **O que acontece se não conectar:** o blog fica pendente. As notícias só vão para as redes, sem passar pelo blog.
+- **Como conectar:** com o login de administrador do WordPress, ou via Git, conforme a hospedagem do site. O envio fica registrado como pendente até a conexão e um post de teste passarem. Nunca prometer publicação automática até o teste passar.
+
+## 6. E-mail da newsletter: Gmail, Hotmail, Outlook ou outro
+
+- **O que é:** o e-mail que envia a newsletter. É o remetente, o e-mail que aparece como quem enviou.
+- **Para que serve:** enviar o resumo da semana por e-mail para a lista de assinantes.
+- **O que acontece se não conectar:** a newsletter é preparada no painel, mas não pode ser enviada. A lista fica guardada, esperando o e-mail.
+- **Como conectar:** pela conexão de e-mail na Muse: Gmail, Hotmail, Outlook ou outro. A lista de e-mails começa vazia.
+- **Limite:** o limite de envio é o do provedor de e-mail. Uma conta comum de Gmail envia cerca de 500 e-mails por dia. Para listas grandes, usar uma ferramenta própria de newsletter.
+
+## 7. Git: guardar o painel e conectar o WordPress
+
+- **O que é:** o Git é uma ferramenta para guardar versões de arquivos. O GitHub é um lugar na internet para guardar esses arquivos e compartilhar.
+- **Para que serve:** guardar o pacote deste painel com todas as versões, e conectar o WordPress quando a hospedagem do site usa Git.
+- **O que acontece se não usar:** o painel continua funcionando. Só não fica guardado no GitHub e o WordPress precisa ser conectado pelo login.
+- **Como usar:** ver o `LEIA-ME.md` do pacote, no passo de publicar no GitHub.
+
+## 8. Telegram: publicar em grupos e canais
+
+- **O que é:** o Telegram é um aplicativo de mensagens, parecido com o WhatsApp, onde dá para criar grupos e canais. Um robô do Telegram é um programa que publica por você, criado pelo BotFather, que é o robô oficial do Telegram para criar robôs.
+- **Para que serve:** publicar o conteúdo aprovado em grupos e canais do Telegram, pela aba Comunidade do painel.
+- **O que acontece se não conectar:** a aba Comunidade mostra só a fila de comentários, DMs e seguidores novos. A publicação em grupos e canais fica pendente, sem fingir que publicou.
+- **Como conectar:** criar o robô no Telegram pelo BotFather e informar o token na importação. O token entra só pelo cartão seguro da Muse, nunca no chat e nunca em arquivo. Depois, colocar o robô dentro dos grupos e canais onde ele vai publicar.
+- **Importante:** o Instagram e o WhatsApp não publicam em grupos por fora. Só o Telegram publica em grupos e canais por fora. E o Telegram não aparece em CTA, palavra-chave ou DM de boas-vindas.
