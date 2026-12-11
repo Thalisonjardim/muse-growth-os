@@ -1,18 +1,18 @@
-# Guia de instalação — Muse Social Media Dashboard
+# Guia de instalação — Muse Growth OS
 
 Projeto independente criado por **Thalison Jardim**. Veja a apresentação completa no [README](README.md).
 
 ## Instale em três passos, sem programação
 
 1. Baixe o repositório em **Code → Download ZIP** e extraia os arquivos.
-2. Abra a Muse (muse.ai ou aplicativo), inicie uma conversa, anexe os documentos e solicite: "Instale o Muse Social Media Dashboard na minha conta. Leia PROMPT.md e VARIAVEIS.md, adapte tudo ao meu perfil, confirme comigo os dados detectados e teste as funções antes de ativar automações."
+2. Abra a Muse (muse.ai ou aplicativo), inicie uma conversa, anexe os documentos e solicite: "Instale o Muse Growth OS na minha conta. Leia PROMPT.md e VARIAVEIS.md, adapte tudo ao meu perfil, confirme comigo os dados detectados e teste as funções antes de ativar automações."
 3. Revise a identidade visual, nicho, referências, concorrentes e conexões detectadas. Confirme o que estiver correto e forneça apenas as informações que faltam.
 
-Não é necessário terminal, Docker, servidor ou programação para importar o modelo. A disponibilidade depende da conta e dos recursos da Muse.
+Não é necessário terminal, Docker, servidor ou programação para importar o modelo. Basta ter uma conta Muse e seguir a confirmação guiada.
 
 ## Conexões opcionais
 
-Instagram e Facebook pela conexão Meta disponível na Muse; agendadores como mLabs ou WoopSocial para outras redes; Meta Ads para tráfego pago; ClickUp ou Trello para tarefas; WordPress para blog; e-mail para newsletter; bot Telegram para grupos e canais autorizados. Veja [o guia de conectores](conectores/README.md). Nenhum conector externo é obrigatório para começar a instalação. Recursos dependentes de conexões ficam pendentes até autorização e teste.
+Instagram e Facebook pela conexão nativa da Muse, sem agendador externo; agendadores como mLabs ou WoopSocial para outras redes; Meta Ads para tráfego pago; ClickUp ou Trello para tarefas; WordPress para blog; e-mail para newsletter; bot Telegram para grupos e canais autorizados. Veja [o guia de conectores](conectores/README.md). Nenhum conector externo é obrigatório para começar a instalação ou para publicar nas redes da Meta pelo fluxo nativo. Recursos dependentes de conexões ficam pendentes até autorização e teste.
 
 ## Checklist
 

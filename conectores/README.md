@@ -6,11 +6,13 @@ Um conector é uma ligação entre o painel e uma ferramenta de fora. Cada conec
 
 A regra principal, em poucas palavras:
 
-- A Muse pode publicar no Instagram e Facebook pela conexão nativa da Meta, quando disponível e autorizada. É só conectar a conta da Meta na Muse.
+- A Muse utiliza os conectores nativos da Meta para publicar e agendar no Instagram e Facebook, sem contratar agendador externo. Basta autorizar as contas.
 - TikTok, LinkedIn, YouTube e outras redes fora da Meta precisam de um agendador, que é uma ferramenta externa que publica por você.
 - O agendador pode ser trocado: mLabs, WoopSocial ou outro. O mLabs é opcional, não é obrigatório.
 
-## 1. Instagram e Facebook (Meta): o que a Muse já faz sozinha
+## 1. Ecossistema Meta: o que a Muse já faz sozinha
+
+A conexão nativa elimina a necessidade de contratar um agendador para Instagram e Facebook. Threads também integra o ecossistema da Muse; a inclusão de seu fluxo de publicação no painel deve respeitar o suporte de formatos. Conectar WhatsApp ou Messenger não implica autorização para publicar em grupos.
 
 - **O que é:** a ligação da Muse com o Instagram e o Facebook. É a ligação com a Meta, a empresa dona das duas redes.
 - **Para que serve:** publicar e agendar posts, carrosséis, reels e stories no Instagram e no Facebook, direto pelo painel, sem ferramenta externa.

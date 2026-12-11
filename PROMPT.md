@@ -1,10 +1,10 @@
-# PROMPT.md: Muse Social Media Dashboard — especificação portátil
+# PROMPT.md: Muse Growth OS — especificação portátil
 
 > Status: especificação de comportamento planejado. Nem todas as integrações estão validadas; teste permissões e conexões antes de considerar qualquer módulo funcional. Exemplos de nicho, identidade e pessoas não são requisitos.
 
 ## O que é este pacote
 
-Este documento especifica o Muse Social Media Dashboard, projeto independente criado por Thalison Jardim para gestão de conteúdo e automação de redes sociais em qualquer nicho. A Muse deve recriar o painel na conta de cada usuário, usando exclusivamente a identidade confirmada na instalação.
+Este documento especifica o Muse Growth OS, projeto independente criado por Thalison Jardim para gestão de conteúdo e automação de redes sociais em qualquer nicho. A Muse deve recriar o painel na conta de cada usuário, usando exclusivamente a identidade confirmada na instalação.
 
 O painel é construído como artefato web fullstack, com dados salvos. Ele NÃO é uma página estática. Ele NÃO publica nada sozinho. Nada é criado, publicado, agendado ou enviado sem aprovação do dono, mostrando conta, imagens em ordem e texto exato.
 
@@ -20,6 +20,8 @@ Leia também `VARIAVEIS.md` antes de construir. A instalação usa a importaçã
 - CTA, palavra-chave e link de comunidade foram removidos. Os campos não aparecem nas telas e os valores nas configurações ficam vazios. A automação de resposta por palavra-chave fica desligada e com a configuração zerada.
 
 ## 2. O que a Muse faz sozinha e o que precisa de ferramenta externa
+
+- Priorizar os recursos nativos de pesquisa, criação de imagens, construção de painéis, análise e tarefas recorrentes da Muse. As ferramentas externas ampliam o sistema, não são dependências da operação básica. Instagram e Facebook utilizam a publicação nativa. Threads pode ser integrado através do recurso nativo correspondente, sem exigir agendador externo; adicionar o destino após verificar o formato e o fluxo. Não confundir integração com WhatsApp ou Messenger com envio automático para grupos.
 
 Esta é a regra de conectores do painel, e a aba Conectores mostra esta mesma explicação.
 

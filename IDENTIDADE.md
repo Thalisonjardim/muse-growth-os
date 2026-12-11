@@ -2,7 +2,7 @@
 
 ## Como usar esta ficha
 
-Ficha de identidade personalizável do Muse Social Media Dashboard. Todos os exemplos são ilustrativos e devem ser substituídos na instalação.
+Ficha de identidade personalizável do Muse Growth OS. Todos os exemplos são ilustrativos e devem ser substituídos na instalação.
 
 Legenda: **[EXEMPLO]** é um valor da marca de exemplo, para trocar. **[VARIÁVEL]** é um campo para preencher na instalação.
 
@@ -11,7 +11,7 @@ Legenda: **[EXEMPLO]** é um valor da marca de exemplo, para trocar. **[VARIÁVE
 - O agendador externo serve SÓ para agendamento e publicação de posts aprovados. Nada de análise automática pelo agendador: quem busca e atualiza é o painel.
 - Tudo roda dentro do painel: buscas, atualizações e mudanças disparam ao clicar e o resultado ou o erro aparece na própria aba. Nada volta para a conversa e nada fica salvo como pedido para fazer depois no chat.
 - O agendador é trocável e o mLabs é opcional. Opções: mLabs, WoopSocial (woopsocial.com, gratuito no plano free, com 2 contas e posts ilimitados, em 9 redes, incluindo Instagram, Facebook, TikTok e LinkedIn) ou outro.
-- A Muse pode publicar no Instagram e Facebook pela conexão nativa da Meta, quando disponível e autorizada. TikTok, LinkedIn, YouTube e outras redes fora da Meta precisam do agendador.
+- A Muse utiliza os conectores nativos da Meta para publicar e agendar no Instagram e Facebook, sem contratar agendador externo. Basta autorizar as contas. TikTok, LinkedIn, YouTube e outras redes fora da Meta precisam do agendador.
 
 ## 1. Nome, arroba e nicho
 
