@@ -1,12 +1,14 @@
-# PROMPT.md: Painel de Instagram para consultoria de e-commerce (modelo portátil)
+# PROMPT.md: Muse Social Media Dashboard — especificação portátil
+
+> Status: especificação de comportamento planejado. Nem todas as integrações estão validadas; teste permissões e conexões antes de considerar qualquer módulo funcional. Exemplos de nicho, identidade e pessoas não são requisitos.
 
 ## O que é este pacote
 
-Este documento é a especificação completa para construir, em outra conta da Muse, um painel igual ao Painel de Instagram da Neo Criativa: um painel de gestão de conteúdo para Instagram e redes sociais, de uma consultoria de e-commerce para lojistas e vendedores de marketplace.
+Este documento especifica o Muse Social Media Dashboard, projeto independente criado por Thalison Jardim para gestão de conteúdo e automação de redes sociais em qualquer nicho. A Muse deve recriar o painel na conta de cada usuário, usando exclusivamente a identidade confirmada na instalação.
 
 O painel é construído como artefato web fullstack, com dados salvos. Ele NÃO é uma página estática. Ele NÃO publica nada sozinho. Nada é criado, publicado, agendado ou enviado sem aprovação do dono, mostrando conta, imagens em ordem e texto exato.
 
-Leia também `VARIAVEIS.md` antes de construir. A instalação usa a importação inteligente, ver seção 27: a Muse primeiro lê o que já existe na conta nova, o Instagram conectado, os posts, a identidade visual, o estilo de carrossel e as ferramentas já ligadas, mostra tudo que encontrou para a pessoa confirmar ou ajustar, e só pergunta o que não encontrou. `VARIAVEIS.md` é a lista de confirmação, não um questionário em branco. Todas as variáveis da Neo marcadas como `[EXEMPLO]` precisam ser trocadas pelos valores da nova conta. Nada de dado real da Neo vai para a nova instalação: sem e-mails, sem tokens, sem senhas, sem chaves, sem valores reais de seguidores ou de contas. A detecção acontece na hora da instalação, na conta nova, não agora.
+Leia também `VARIAVEIS.md` antes de construir. A instalação usa a importação inteligente, ver seção 27: a Muse primeiro lê o que já existe na conta nova, o Instagram conectado, os posts, a identidade visual, o estilo de carrossel e as ferramentas já ligadas, mostra tudo que encontrou para a pessoa confirmar ou ajustar, e só pergunta o que não encontrou. `VARIAVEIS.md` é a lista de confirmação, não um questionário em branco. Todas as variáveis da marca de exemplo marcadas como `[EXEMPLO]` precisam ser trocadas pelos valores da nova conta. Nada de dado real da marca de exemplo vai para a nova instalação: sem e-mails, sem tokens, sem senhas, sem chaves, sem valores reais de seguidores ou de contas. A detecção acontece na hora da instalação, na conta nova, não agora.
 
 ## 1. Regra governante
 
@@ -23,15 +25,15 @@ Esta é a regra de conectores do painel, e a aba Conectores mostra esta mesma ex
 
 - A Muse, sem conectar nada de fora, já publica no Instagram, no Facebook e em tudo que é da Meta, porque os conectores da Meta já fazem parte da Muse. Publicar e agendar nessas redes não precisa de ferramenta externa.
 - As redes fora da Meta precisam de uma ferramenta externa, um agendador. São elas: TikTok, LinkedIn, YouTube e qualquer outra rede fora da Meta. Para essas, o painel entrega o post aprovado ao agendador configurado.
-- O agendador é trocável e fica EM ABERTO. Opções: mLabs, WoopSocial ou outro. O mLabs é OPCIONAL, não obrigatório. Na conta pessoal do dono não tem mLabs, e o painel funciona sem ele. Sem agendador conectado, as redes fora da Meta ficam como pendentes, sem fingir que publicaram.
+- O agendador é trocável e fica EM ABERTO. Opções: mLabs, WoopSocial ou outro. O mLabs é OPCIONAL, não obrigatório. O painel pode ser configurado sem mLabs. Sem agendador conectado, as redes fora da Meta ficam como pendentes, sem fingir que publicaram.
 - A aba Conectores mostra, para cada conector, se já está integrado, se está disponível para conectar ou se ainda não está integrado, com esta explicação de o que é possível sem nada externo e o que precisa de ferramenta externa.
 - Outras ferramentas ficam em aberto e são opcionais: Trello como alternativa ao ClickUp para tarefas e roteiros, Hotmail e Outlook como alternativa de e-mail remetente para a newsletter, e Git como opção de conexão para o WordPress e para versionar o painel.
 
 ## 3. Agendador trocável (mLabs opcional)
 
 - A configuração do painel tem o campo do agendador: qual agendador está configurado (mLabs, WoopSocial ou outro), e o estado da conexão dele.
-- O mLabs se conecta por MCP, em `https://mcp.mlabs.io/mcp`, com OAuth. É a opção usada na conta profissional da Neo. Não é obrigatório.
-- O WoopSocial (woopsocial.com) é uma ferramenta gratuita para agendar e publicar posts, usada pelo dono na conta pessoal dele. O plano free tem 2 contas e posts ilimitados, e cobre 9 redes, incluindo Instagram, Facebook, TikTok e LinkedIn. Ele tem API e servidor MCP próprios em `https://api.woopsocial.com/mcp`, que é por onde a Muse fala com ele. Como a Muse já publica no Instagram e no Facebook sem ferramenta externa, o WoopSocial entra como uma opção gratuita para agendar e publicar, inclusive nas redes fora da Meta que ele cobre. Na instalação, conferir a lista completa das 9 redes e deixar como pendente a rede que nenhum agendador escolhido cobre.
+- O mLabs se conecta por MCP, em `https://mcp.mlabs.io/mcp`, com OAuth. Não é obrigatório.
+- O WoopSocial (woopsocial.com) é uma ferramenta gratuita para agendar e publicar posts. O plano free tem 2 contas e posts ilimitados, e cobre 9 redes, incluindo Instagram, Facebook, TikTok e LinkedIn. Ele tem API e servidor MCP próprios em `https://api.woopsocial.com/mcp`, que é por onde a Muse fala com ele. Como a Muse já publica no Instagram e no Facebook sem ferramenta externa, o WoopSocial entra como uma opção gratuita para agendar e publicar, inclusive nas redes fora da Meta que ele cobre. Na instalação, conferir a lista completa das 9 redes e deixar como pendente a rede que nenhum agendador escolhido cobre.
 - Outro agendador qualquer pode ser ligado no lugar, desde que receba o post aprovado com imagens e legenda e devolva estado e link. O nome do agendador aparece na tela de publicação, para o dono saber por onde o post vai sair.
 - Enquanto nenhum agendador estiver conectado, o fluxo de publicar mostra o aviso de que as redes fora da Meta estão pendentes de conexão, e só permite publicar nas redes da Meta.
 
@@ -85,16 +87,16 @@ Especificação completa em `MODELO-CARROSSEL.md`. Resumo das regras que não mu
 - Quando a imagem de fundo tiver alguma coisa interessante na mão do personagem, ela precisa aparecer: colocar o personagem mais alto, para a mão e o objeto ficarem visíveis e não serem cobertos pelo título ou pelo subtítulo.
 - Fundo diferente e criativo por post, com gradiente, luz e neon. Nunca imagem crua da internet. Variar a cor da camisa, a pose e o objeto em cada capa. O rosto nunca muda.
 - Slides do meio: título mais acima, na parte de cima do card, maior e com destaque. Sem linha de progresso, sem número do card, sem indicador de passo, sem ícone e sem selo do tema. Manter o subtítulo e o quadro com o número embaixo. Centralizar o bloco de cada card no espaço livre, com respiro parecido em cima e embaixo, ajustando card por card.
-- Último card: estilo original. "Salve" e "Siga a Neo" bem pequenininhos lá em cima, sem faixa embaixo, título um pouquinho menor e com peso de fonte maior, título e subtítulo mais centralizados, arte minimalista com bastante espaço de respiro. Palavras de destaque em branco, nunca azul. Sem imagem, só o fundo verde-lima com os textos. "Salve" e "Siga a Neo" aparecem só no último card.
+- Último card: estilo original. "Salve" e "Siga o perfil" bem pequenininhos lá em cima, sem faixa embaixo, título um pouquinho menor e com peso de fonte maior, título e subtítulo mais centralizados, arte minimalista com bastante espaço de respiro. Palavras de destaque em branco, nunca azul. Sem imagem, só o fundo verde-lima com os textos. "Salve" e "Siga o perfil" aparecem só no último card.
 - O post de imagem única usa a mesma estrutura de capa: pessoa grande e centralizada, cabeça mais para cima, corpo sumindo no escuro, título embaixo.
 - O texto do carrossel é uma conversa: textos de apoio com 2 a 4 linhas curtas, falando com o leitor, com pergunta, exemplo e ligação entre os slides. Vale para os slides e para a legenda.
 - Todo número no carrossel tem que ser a informação em si, com explicação específica do que ele é e por que importa. Número só para encher o card ou para decorar sai.
 - Nunca colocar barra nos títulos. Nunca colocar travessão em nenhuma parte do painel, dos roteiros, dos slides e das legendas. Usar ponto, vírgula ou dois-pontos no lugar. Os títulos quebram de linha pela largura, de forma natural.
-- O arroba é sempre o handle da conta, nunca outro. No exemplo da Neo, @neocriativa.digital, nunca @neocriativa. Vale para rodapé dos cards, preview, PNG final e legendas. O handle é variável de instalação, ver `VARIAVEIS.md`.
+- O arroba é sempre o handle da conta, nunca outro. Use somente o arroba confirmado. Vale para rodapé dos cards, preview, PNG final e legendas. O handle é variável de instalação, ver `VARIAVEIS.md`.
 - A régua de relevância vale antes de criar ou indicar um carrossel: a informação é relevante, vai ajudar alguém e vai fazer o seller seguir a marca? Se não estiver nesse nível, melhorar o texto ou nem indicar. O objetivo é furar a bolha.
 - Legenda maior que o costume, pensando em SEO, com 3 a 5 palavras-chave encaixadas na conversa, de forma natural, sem forçar. Hashtags: testar 3 a 5 por post, com as palavras-chave mais específicas do tema. Sem fonte na legenda: a fonte fica só no Radar e nos dados do painel, nunca na legenda.
 - Persona por tema: a pessoa técnica cobre Mercado Livre, nota fiscal, financeiro e margem, com tom mais sério e técnico. A pessoa comercial cobre IA, TikTok e novidades de vendas, com tom mais solto e engraçado. Tema genérico da marca: os dois fundadores. Tema de outra marca ou plataforma: a pessoa daquele tema, criada no mesmo estilo. A capa e o roteiro já nascem com a pessoa certa pelo tema, e a área de ajustes permite trocar.
-- Consistência do rosto: as pessoas têm que ser iguais em todos os posts, visualmente, com a mesma estética. Sempre gerar a partir das mesmas referências, que são variáveis de instalação: foto de referência de cada pessoa. Nunca mudar idade, barba, cabelo ou traços entre posts. No exemplo da Neo, Paulo na faixa dos 40 anos, rosto leve, quase sem rugas, sem ar cansado, cabelo totalmente grisalho, rosto limpo sem barba, olhos castanhos escuros, nunca verdes. Alberto com cerca de 30 anos, barba curta e bem aparada, sem fios brancos. A referência de realismo é a capa mais realista aprovada, com pele natural, luz realista e cara de foto de verdade.
+- Consistência do rosto: as pessoas têm que ser iguais em todos os posts, visualmente, com a mesma estética. Sempre gerar a partir das mesmas referências, que são variáveis de instalação: foto de referência de cada pessoa. Nunca mudar idade, barba, cabelo ou traços entre posts. A aparência deve ser definida pelas referências autorizadas de cada pessoa; nunca reutilizar traços de outra conta.
 
 ## 9. Roteiros de Reels
 
@@ -182,7 +184,7 @@ Especificação completa em `MODELO-CARROSSEL.md`. Resumo das regras que não mu
 ## 18. Automações
 
 - A aba Automações lista as automações do sistema e as personalizadas. Automação do sistema só pode ser ligada ou desligada, não apagada.
-- Automações do sistema, com o estado inicial da Neo como exemplo:
+- Automações do sistema, com o estado inicial ilustrativo:
   - Resposta a comentários com palavra-chave: desligada, configuração zerada. O texto guardado pode ainda mencionar comunidade, mas a configuração está vazia e a automação não faz nada.
   - DM de boas-vindas a seguidores novos: ligada. Mensagem definida pelo dono, sem menção a comunidade. O texto exato é variável de instalação.
   - Story em toda publicação: ligada. Texto curto, capa adaptada para 9:16, adesivo de link para o post.
@@ -206,13 +208,13 @@ Especificação completa em `MODELO-CARROSSEL.md`. Resumo das regras que não mu
 
 - Tema claro e tema escuro. No tema escuro, o fundo fica preto, para dar mais contraste no dashboard.
 - Tipografia com hierarquia de verdade: textos e títulos maiores, texto pequeno de apoio continua pequeno. Sombras reforçadas em três camadas nos cards, no modal e nos botões, cantos mais arredondados, sombra embaixo do texto dos títulos de seção e dos números grandes.
-- Fonte da interface e fonte dos carrosséis são variáveis de instalação. No exemplo da Neo, Satoshi na interface e Inter nos carrosséis, ambas propostas, não confirmadas como marca.
+- Fonte da interface e fonte dos carrosséis são variáveis de instalação. No Exemplo ilustrativo, Satoshi na interface e Inter nos carrosséis, ambas propostas, não confirmadas como marca.
 - Em celular, a barra de abas rola na horizontal. É comportamento conhecido, não defeito a corrigir nesta importação.
 
 ## 22. Dados
 
 - O esquema completo dos dados está em `ESQUEMA-DADOS.md`: configurações, automações, carrosséis e slides, ideias, notícias do Radar, virais e perfis acompanhados, publicações, fotos, Analytics e insights, newsletter, ClickUp e comunidade.
-- A nova instalação começa com o que a detecção encontrou na conta nova e a pessoa confirmou, ver seção 27: configurações, identidade visual, estilo de carrossel, concorrentes e ferramentas já ligadas. As ideias, as notícias do Radar, os virais e as publicações começam vazios, para a Muse preencher com a análise da conta nova. Nada de dado real da Neo é importado: sem carrosséis, sem ideias, sem notícias, sem virais e sem publicações da conta original. As automações do sistema começam com o estado padrão, e a pessoa confirma ou muda na importação.
+- A nova instalação começa com o que a detecção encontrou na conta nova e a pessoa confirmou, ver seção 27: configurações, identidade visual, estilo de carrossel, concorrentes e ferramentas já ligadas. As ideias, as notícias do Radar, os virais e as publicações começam vazios, para a Muse preencher com a análise da conta nova. Nada de dado real da marca de exemplo é importado: sem carrosséis, sem ideias, sem notícias, sem virais e sem publicações da conta original. As automações do sistema começam com o estado padrão, e a pessoa confirma ou muda na importação.
 
 ## 23. O que NÃO existe neste painel
 
@@ -302,7 +304,7 @@ Nada é detectado agora, neste pacote. A detecção acontece na hora da instala�
 
 A Muse mostra tudo que encontrou em uma tela de confirmação, em linguagem simples, item por item, com o que é, para que serve e o que acontece se mudar. A pessoa só confirma se é exatamente isso ou ajusta cada item. Junto com a confirmação, a Muse mostra um carrossel de exemplo gerado no estilo detectado, com capa, 2 ou 3 slides do meio e último card, sobre um tema real e recente da conta, para a pessoa ver como o painel vai gerar os carrosséis naquele estilo antes de confirmar.
 
-Se a conta nova já tem tudo pronto e conectado, como a conta pessoal do dono, a importação só pega tudo que já tem e pede a confirmação. Nada é perguntado de novo.
+Se a conta nova já tem tudo pronto e conectado, a importação só pega tudo que já tem e pede a confirmação. Nada é perguntado de novo.
 
 ### Passo C: instalação
 

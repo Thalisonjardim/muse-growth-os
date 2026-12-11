@@ -1,18 +1,18 @@
-# Modelo de carrossel da Neo Criativa
+# Modelo de carrossel da marca confirmada
 
 ## Quando usar
 
-- Use esta skill quando for criar ou refazer um carrossel da Neo Criativa, ou um post de imagem única.
+- Use esta skill quando for criar ou refazer um carrossel da marca confirmada, ou um post de imagem única.
 
 - Use também quando for revisar um carrossel que saiu com texto seco, com layout torto, com espaçamento sobrando em cima ou embaixo, ou fora do modelo aprovado.
 
 ## O modelo aprovado, medido no carrossel do frete grátis
 
-- O modelo é o carrossel do frete grátis com o Paulo na capa, aprovado pelo usuário em 2026-12-10, com a composição da capa de IA do Alberto. Toda medida abaixo vem desse carrossel, no formato 1080 por 1350.
+- O modelo visual de referência usa o formato 1080 por 1350; adapte ao estilo aprovado.
 
 - O carrossel tem até 7 cards. O que manda é a informação, não um número fixo. Se a informação estiver bem passada, fácil de entender o que é, por que e para que, funciona. Não é só botar card.
 
-- O arroba é sempre @neocriativa.digital, nunca @neocriativa, no rodapé dos cards, no preview, no PNG final e nas legendas.
+- O arroba é sempre o confirmado na instalação, no rodapé dos cards, no preview, no PNG final e nas legendas.
 
 ## Cores e estilo
 
@@ -52,7 +52,7 @@
 
 - Contraste é regra: o título nunca pode ficar difícil de enxergar sobre o fundo. Se o azul da palavra-chave não der para ler, troque para branco ou fortaleça o degradê escuro atrás do texto, até ler com clareza.
 
-- Sem logotipo da Neo, sem arroba e sem arrasta na capa. Só pílula, pessoa, título e subtítulo.
+- Sem logotipo da marca de exemplo, sem arroba e sem arrasta na capa. Só pílula, pessoa, título e subtítulo.
 
 - O post de imagem única usa exatamente esta mesma estrutura de capa.
 
@@ -66,19 +66,19 @@
 
 - Quadro com o número embaixo do texto de apoio quando o número for a informação em si, com a explicação do que ele é e por que importa. Número só para encher o card ou decorar sai.
 
-- Rodapé na parte de baixo do card: à esquerda, logotipo circular da Neo, Neo Criativa e @neocriativa.digital embaixo; à direita, o botão vazado ARRASTA PRO LADO. O rodapé fica sempre no mesmo lugar, e o bloco de texto nunca encosta nele.
+- Rodapé na parte de baixo do card: à esquerda, logotipo circular da marca de exemplo, nome da marca e [ARROBA_DA_MARCA] embaixo; à direita, o botão vazado ARRASTA PRO LADO. O rodapé fica sempre no mesmo lugar, e o bloco de texto nunca encosta nele.
 
 - O bloco inteiro, título mais texto de apoio mais quadro do número, fica equilibrado no espaço livre entre a pílula do topo e o rodapé, com respiro parecido em cima e embaixo. Card com título colado no topo e um vazio enorme embaixo está errado. Card com texto apertado no rodapé também está errado.
 
 - Não mostre linha de progresso, número do card, indicador de passo, ícone ou selo do tema abaixo do título. Nada disso entra.
 
-- Salve e Siga a Neo não aparecem nos cards internos. Só no último card.
+- Salve e Siga o perfil não aparecem nos cards internos. Só no último card.
 
 ## O último card, o que mais sai errado
 
 - Fundo verde-lima vivo e liso, sem imagem nenhuma. É o único card claro do carrossel.
 
-- Salve e Siga a Neo bem pequenininhos lá em cima, como no modelo original: Salve em pílula preta e Siga a Neo em pílula vazada com contorno preto. Sem faixa de Salve e Siga embaixo.
+- Salve e Siga o perfil bem pequenininhos lá em cima, como no modelo original: Salve em pílula preta e Siga o perfil em pílula vazada com contorno preto. Sem faixa de Salve e Siga embaixo.
 
 - Sem pílula de palavra-chave ou de seção no último card. Nada de PRA VOCÊ ou similar.
 
@@ -90,13 +90,13 @@
 
 - Arte minimalista, com bastante espaço de respiro e sem ficar cheia de coisa. O bloco de título e texto fica centralizado na vertical, com respiro parecido em cima e embaixo. Último card com texto colado no topo e vazio embaixo está errado, e é o erro mais comum.
 
-- Rodapé só com o logotipo circular preto da Neo, Neo Criativa e o arroba. Sem arrasta, sem linha de fonte.
+- Rodapé só com o logotipo circular preto da marca de exemplo, nome da marca e o arroba. Sem arrasta, sem linha de fonte.
 
 ## Quem aparece na capa
 
-- A pessoa nasce do tema: Paulo é o técnico, de Mercado Livre, nota fiscal, financeiro, margem, precificação, frete e logística. Alberto é o comercial, de IA, TikTok, novidades de tipos de vendas e live commerce. Tema genérico da marca: os dois fundadores. Tema de outra marca ou plataforma: a pessoa daquela marca, criada no mesmo estilo tratado.
+- Escolha a pessoa conforme os papéis e temas confirmados. Perfis individuais podem usar uma pessoa; marcas sem porta-voz podem usar capas sem rosto.
 
-- Para gerar o Paulo, use a skill de imagem do Paulo. Para gerar o Alberto, use a skill de imagem do Alberto. O rosto nunca muda entre os posts, e a área de ajustes pode trocar a pessoa quando o usuário pedir.
+- Use referências visuais autorizadas da pessoa escolhida. Mantenha consistência e solicite aprovação.
 
 ## O texto é uma conversa
 
@@ -108,27 +108,27 @@
 
 - Nunca coloque barra nos títulos e nunca coloque travessão em subtítulo, texto, legenda ou qualquer parte. Use ponto, vírgula ou dois-pontos no lugar.
 
-- Escreva no tom da pessoa certa: Paulo mais técnico e um pouco mais sério, Alberto mais solto e engraçado.
+- Adapte o tom à pessoa e ao tema confirmados.
 
 - Conteúdo de topo de funil: a pessoa entende rapidamente do que se trata.
 
 ## A régua de relevância
 
-- Antes de criar ou indicar um carrossel, pergunte: essa informação é relevante, vai ajudar alguém e vai fazer o seller seguir a Neo?
+- Antes de criar ou indicar um carrossel, pergunte: essa informação é relevante, vai ajudar alguém e vai fazer o seller seguir a marca?
 
 - Pense sempre na forma, na linguagem e no tipo de conteúdo, tudo com esse objetivo, usando todo o conhecimento de vendas e de e-commerce.
 
-- Se o conteúdo não estiver nesse nível, melhore o texto ou nem indique. O objetivo é furar a bolha, com conteúdo relevante que aparece para quem ainda não segue a Neo.
+- Se o conteúdo não estiver nesse nível, melhore o texto ou nem indique. O objetivo é furar a bolha, com conteúdo relevante que aparece para quem ainda não segue a marca.
 
 ## Legenda e SEO
 
-- Legenda maior do que o costume, pensando em SEO, com mais conteúdo e de 3 a 5 palavras-chave encaixadas de forma natural na conversa, sem forçar e sem virar lista solta. Use a lista em `~/workspace/painel-v2-para-outra-conta/palavras-chave-seo-neo-criativa.md`.
+- Legenda maior do que o costume, pensando em SEO, com mais conteúdo e de 3 a 5 palavras-chave encaixadas de forma natural na conversa, sem forçar e sem virar lista solta. Use a lista em `PALAVRAS-CHAVE-SEO.md`.
 
 - De 3 a 5 hashtags por post, com as palavras-chave mais específicas do tema.
 
-- Nunca coloque a fonte na legenda. O texto é da Neo, não é cópia do que foi publicado. A fonte fica só no Radar e nos dados do painel.
+- Nunca coloque a fonte na legenda. O texto deve ser original da marca, não é cópia do que foi publicado. A fonte fica só no Radar e nos dados do painel.
 
-- Feche com pergunta ao leitor, Salve este post e Siga @neocriativa.digital.
+- Feche com pergunta ao leitor, Salve este post e Siga o perfil confirmado.
 
 - Quando o usuário selecionar LinkedIn, gere a versão com a capa como imagem única e todo o conteúdo reescrito em texto corrido, organizado e bonito. Nunca copie e cole os textos dos slides.
 
@@ -146,11 +146,11 @@
 
 ## Referências
 
-- Especificação do modelo aprendido do Canva em `~/workspace/painel-v2-para-outra-conta/MODELO-CARROSSEL-NEO-CANVA.md`.
+- Especificação do modelo aprendido do Canva em `MODELO-CARROSSEL.md`.
 
 - Regras de marca em `~/workspace/painel-v2-para-outra-conta/IDENTIDADE.md`.
 
-- Skill de imagem do Paulo em `~/workspace/custom-skills/imagem-paulo/SKILL.md` e skill de imagem do Alberto em `~/workspace/custom-skills/imagem-alberto/SKILL.md`.
+- Use somente referências e skills de imagem disponíveis e autorizadas na instalação.
 
 - Skill de roteiros humanizados em `~/workspace/custom-skills/roteiros-humanizados/SKILL.md` para roteiro de Reels.
 

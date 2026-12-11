@@ -2,7 +2,7 @@
 
 ## Como usar esta lista
 
-Esta é a lista de palavras-chave de SEO da Neo Criativa. Cada palavra é um `[EXEMPLO]` para trocar pelas palavras da marca nova. A regra não muda: encaixar várias palavras-chave em cada legenda, de forma natural, sem forçar, conversando com quem lê. Nunca despejar a lista na legenda.
+Lista ilustrativa de palavras-chave de SEO. E-commerce é apenas um exemplo: substitua os termos pelos temas e palavras-chave do nicho confirmado na instalação.
 
 ## Palavras-chave de base (valem para quase todo post)
 
@@ -10,7 +10,7 @@ Esta é a lista de palavras-chave de SEO da Neo Criativa. Cada palavra é um `[E
 
 ## Por tema
 
-Troque cada tema pelos temas da marca nova. Os temas abaixo são os da Neo, como exemplo.
+Troque cada tema pelos temas da marca nova. Os temas abaixo são os da marca de exemplo, como exemplo.
 
 ### Margem e financeiro
 

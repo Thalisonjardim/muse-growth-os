@@ -2,12 +2,12 @@
 
 ## Como usar este documento
 
-Este é o modelo de carrossel da Neo Criativa, aprendido do Canva. Cada valor da Neo aparece como `[EXEMPLO]`, para trocar pelos valores da marca nova. O link do Canva da Neo é só um exemplo: a marca nova usa o próprio link de referência, ou segue este documento sem link.
+Modelo personalizável de carrossel. Substitua cores, textos, pessoas e elementos pela identidade confirmada. A marca pode fornecer seu próprio modelo Canva.
 
 ## Estilo geral
 
 - Carrossel de até 7 cards em 1080 por 1350 (4:5). Começa com 5 e vai até 7. O que manda é a informação.
-- Paleta: `[VARIÁVEL: cores da marca]`. Exemplo da Neo: azul-marinho bem escuro no fundo dos slides internos, verde-lima vivo nos destaques e no último card, azul claro nas palavras de destaque dos slides escuros, textos principais em branco.
+- Paleta: `[VARIÁVEL: cores da marca]`. Exemplo ilustrativo: azul-marinho bem escuro no fundo dos slides internos, verde-lima vivo nos destaques e no último card, azul claro nas palavras de destaque dos slides escuros, textos principais em branco.
 - Tipografia sem serifa. Títulos em caixa alta, grandes, extrabold, aspecto condensado, ocupando a largura do slide. Texto de apoio em fonte regular, bem menor. Nome da fonte: `[VARIÁVEL]`.
 - Fundos chapados, sem textura. Foto na capa, cor escura lisa nas internas, cor de destaque lisa no final.
 - Margens laterais generosas, cerca de 40 a 50 px, muito espaço vazio nas internas.
@@ -31,7 +31,7 @@ Este é o modelo de carrossel da Neo Criativa, aprendido do Canva. Cada valor da
 ## Slides do meio: internos
 
 - Fundo escuro e liso.
-- Topo: pílula com a seção do card, em caixa alta. Exemplo da Neo: "O DADO", "NA PRÁTICA".
+- Topo: pílula com a seção do card, em caixa alta. Exemplo ilustrativo: "O DADO", "NA PRÁTICA".
 - Manchete branca grande, com palavra-chave em azul claro. Título mais acima, na parte de cima do card, maior e com destaque.
 - Texto de apoio branco, regular, em 3 a 4 linhas.
 - Fonte da informação em cinza bem pequeno, acima do rodapé.
@@ -64,7 +64,7 @@ Este é o modelo de carrossel da Neo Criativa, aprendido do Canva. Cada valor da
 - O título da capa tem gatilho mental e informação, sem ser muito grande, e encaixa certinho no tema.
 - Nunca coloque barra nos títulos. Nunca coloque travessão nos subtítulos, textos e legendas. Use ponto, vírgula ou dois-pontos no lugar. Os títulos quebram de linha pela largura, de forma natural.
 - Escreva no tom da pessoa certa, com a pessoa técnica mais séria e a pessoa comercial mais solta e engraçada.
-- O arroba é sempre o handle da conta, nunca outro. Exemplo da Neo: @neocriativa.digital, nunca @neocriativa. Vale para rodapé dos cards, preview, PNG final e legendas.
+- O arroba é sempre o handle da conta, nunca outro. Exemplo ilustrativo: @marca.exemplo, nunca @marca.exemplo. Vale para rodapé dos cards, preview, PNG final e legendas.
 
 ## Os números e a quantidade de cards
 
@@ -84,7 +84,7 @@ Este é o modelo de carrossel da Neo Criativa, aprendido do Canva. Cada valor da
 - Tema genérico da marca: os dois fundadores. Tema de outra marca ou plataforma: a pessoa daquele tema, criada no mesmo estilo.
 - A capa e o roteiro já nascem com a pessoa certa pelo tema. A área de ajustes permite trocar.
 - Consistência do rosto: as pessoas têm que ser iguais em todos os posts, visualmente, com a mesma estética. Sempre gerar a partir das mesmas referências: `[VARIÁVEL: foto de referência de cada pessoa]`. Nunca mudar idade, barba, cabelo ou traços entre posts.
-- Exemplo da Neo: Paulo na faixa dos 40 anos, rosto leve, quase sem rugas, sem ar cansado, cabelo totalmente grisalho, rosto limpo sem barba, olhos castanhos escuros, nunca verdes. Alberto com cerca de 30 anos, barba curta e bem aparada, sem fios brancos, bem jovem.
+- Utilize referências visuais autorizadas. Não imponha características físicas de outra instalação.
 - A referência de realismo é a capa mais realista aprovada, com pele natural, luz realista e cara de foto de verdade.
 
 ## SEO nas legendas

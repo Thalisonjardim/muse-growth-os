@@ -2,7 +2,7 @@
 
 ## Quando usar
 
-- Use esta skill quando for escrever um roteiro de Reels ou de vídeo curto para a Neo Criativa, ou quando o usuário pedir um roteiro mais humano e melhor.
+- Use esta skill quando for escrever um roteiro de Reels ou de vídeo curto para a marca confirmada, ou quando o usuário pedir um roteiro mais humano e melhor.
 
 - Use também quando for revisar um roteiro que saiu robótico, curto demais ou só com título e descrição mínima.
 
@@ -12,9 +12,9 @@
 
 - Anote os fatos reais com fonte, número e data, e use só esses fatos no roteiro. Nunca invente número, data, fonte ou fala de outra pessoa.
 
-- Passe na régua de relevância: a informação é relevante, vai ajudar alguém e vai fazer o seller seguir a Neo? Se não estiver nesse nível, melhore o ângulo ou nem indique o roteiro.
+- Passe na régua de relevância: a informação é relevante, vai ajudar alguém e vai fazer o seller seguir a marca? Se não estiver nesse nível, melhore o ângulo ou nem indique o roteiro.
 
-- Escolha a pessoa certa pelo tema antes de escrever, porque o tom nasce da pessoa. Paulo cobre o lado técnico, como Mercado Livre, nota fiscal, financeiro, margem, precificação e frete, com tom mais sério e didático. Alberto cobre o lado comercial, como IA, TikTok, novidades de vendas e live commerce, com tom mais solto e engraçado.
+- Escolha a pessoa conforme os papéis e temas confirmados; adapte o tom ao perfil.
 
 ## Como humanizar a fala
 
@@ -86,15 +86,15 @@
 
 ## Exemplo de referência
 
-- Siga o padrão do roteiro exemplo da CIDE-Digital em `~/workspace/painel-v2-para-outra-conta/roteiro-exemplo-cide-60-90s.md`, com 75 segundos, blocos com tempo, fala, ênfase, tela e edição.
+- Utilize roteiros de 60 a 90 segundos, com blocos de tempo, fala, ênfase, tela e edição.
 
-- Siga também as regras de marca e de texto em `~/workspace/painel-v2-para-outra-conta/MODELO-CARROSSEL-NEO-CANVA.md` e a skill de carrossel em `~/workspace/custom-skills/carrossel-neo/SKILL.md`.
+- Siga MODELO-CARROSSEL.md e skills/carrossel-personalizado/SKILL.md.
 
 ## Available connectors
 
 - [Instagram](/opt/hatch/connectors/instagram/CONNECTOR.md) for publishing the finished reel after the user approves the exact script and media.
 
-- [mLabs](~/workspace/custom-connectors/custom.mlabs/CONNECTOR.md) for scheduling the finished reel, since mLabs is used only for scheduling.
+- [mLabs](conectores/README.md) for scheduling the finished reel, since mLabs is used only for scheduling.
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 

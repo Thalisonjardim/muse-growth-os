@@ -6,7 +6,7 @@ Um conector é uma ligação entre o painel e uma ferramenta de fora. Cada conec
 
 A regra principal, em poucas palavras:
 
-- A Muse, sem conectar nada de fora, já publica no Instagram, no Facebook e em tudo que é da Meta. É só conectar a conta da Meta na Muse.
+- A Muse pode publicar no Instagram e Facebook pela conexão nativa da Meta, quando disponível e autorizada. É só conectar a conta da Meta na Muse.
 - TikTok, LinkedIn, YouTube e outras redes fora da Meta precisam de um agendador, que é uma ferramenta externa que publica por você.
 - O agendador pode ser trocado: mLabs, WoopSocial ou outro. O mLabs é opcional, não é obrigatório.
 
@@ -23,8 +23,8 @@ A regra principal, em poucas palavras:
 - **Para que serve:** publicar e agendar nas redes que a Muse não alcança sozinha.
 - **O que acontece se não conectar:** Instagram e Facebook continuam publicando normalmente. TikTok, LinkedIn, YouTube e as outras redes fora da Meta ficam como pendentes no painel, sem fingir que publicaram.
 - **Opções:**
-  - **mLabs:** usado na conta profissional da Neo. Conecta por MCP, em `https://mcp.mlabs.io/mcp`. É pago e é opcional, não é obrigatório.
-  - **WoopSocial (woopsocial.com):** ferramenta gratuita para agendar e publicar posts, usada pelo dono na conta pessoal dele. O plano free tem 2 contas e posts ilimitados, e cobre 9 redes, incluindo Instagram, Facebook, TikTok e LinkedIn. Conecta por MCP em `https://api.woopsocial.com/mcp`.
+  - **mLabs:** Conecta por MCP, em `https://mcp.mlabs.io/mcp`. É pago e é opcional, não é obrigatório.
+  - **WoopSocial (woopsocial.com):** ferramenta gratuita para agendar e publicar posts. O plano free tem 2 contas e posts ilimitados, e cobre 9 redes, incluindo Instagram, Facebook, TikTok e LinkedIn. Conecta por MCP em `https://api.woopsocial.com/mcp`.
   - **Outro:** qualquer agendador que receba o post aprovado com imagens e legenda e devolva o estado e o link da publicação.
 - **Como conectar:** o mLabs conecta pelo fluxo da Muse para o servidor MCP. O WoopSocial conecta pelo servidor MCP dele. Outro agendador conecta do jeito que ele oferecer, e a forma precisa ser verificada na instalação.
 

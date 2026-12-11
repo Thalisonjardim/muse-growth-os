@@ -2,7 +2,7 @@
 
 ## O que é este documento, em palavras simples
 
-Este documento desenha como os dados do painel são guardados: cada lista tem um nome, cada item tem campos, e cada campo tem um tipo. É um documento técnico, para quem vai montar o painel. Os exemplos aqui são inventados, com uma marca fictícia, para mostrar o formato. Nenhum dado real da Neo está aqui.
+Este documento desenha como os dados do painel são guardados: cada lista tem um nome, cada item tem campos, e cada campo tem um tipo. É um documento técnico, para quem vai montar o painel. Os exemplos aqui são inventados, com uma marca fictícia, para mostrar o formato. Nenhum dado real da marca de exemplo está aqui.
 
 ## Configurações (settings)
 
