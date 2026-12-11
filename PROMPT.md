@@ -311,3 +311,15 @@ Depois da confirmação, a Muse aplica o que foi confirmado e monta o painel com
 ### Se a detecção não encontrar nada
 
 Se a Muse não encontrar um item, aí sim ela pergunta, só aquele item, na hora da confirmação. O item fica marcado como pendente até a pessoa responder ou conectar. A instalação não trava por causa de um item que falta: o painel monta com o que foi confirmado e o resto fica pendente para configurar depois.
+
+## Ajustes de uso e visual
+
+- Story de divulgação do post sai com link clicável para o post do feed, como figurinha de link. Se o agendador usado não anexar figurinha de link no story, o story sai pela rota direta da rede, logo depois que o post entra no ar. Agendando, o story aguarda o post e uma conferência periódica do painel publica com link. A prévia do story aparece antes de publicar, e o resultado fica gravado no card do post publicado, sem fingir link que não foi.
+- Colaboração no Instagram: no passo de marcar pessoas, além da marcação normal, existe a opção de entrar como colaborador, quando a rota de publicação permitir. Se não permitir, isso aparece claro nesse passo.
+- Post publicado mostra as redes onde foi, com data, hora e link, e as redes onde não foi, com opção de publicar nelas. Vale também para post já publicado antes, incluindo publicar o story com link quando o story saiu sem link, sem republicar o feed.
+- Último passo do fluxo de publicar tem um botão só de publicar, com a escolha Agora ou Agendar no mesmo lugar.
+- Em Ideias, os botões de funções ficam no topo e embaixo só os botões de aba: Curadoria pronta e Banco de ideias. Mandou criar o post a partir do Banco, a ideia sai do Banco na hora e segue o percurso sem duplicar. O alerta de notícia pronta da pesquisa é verde e some sozinho quando a ideia vira post, é removida ou já foi decidida.
+- Fora Busca de Virais, Posts e Esteira, todas as caixas nascem fechadas com setinha de abrir e fechar: notícia e conteúdo mostram título e informações principais, função mostra só o título. O painel lembra no aparelho o que ficou aberto.
+- Em Busca de Virais, os perfis acompanhados ficam em botão no topo, abrindo pela lateral. Na Esteira, a função do sistema de tarefas fica em botão no topo, abrindo pela lateral. No Radar, a caixa de alertas tem setinha de abrir e fechar.
+- Em Posts, todo post, inclusive aprovado e já publicado, tem descartar e excluir iguais aos da fila de publicar, com confirmação e sem apagar nada nas redes.
+- Visual limpo e objetivo, com o cuidado maior no Analytics: hierarquia clara, números em destaque, gráficos com legenda, listas e rankings legíveis, sem tirar dado e sem mudar número.
