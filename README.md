@@ -1,152 +1,245 @@
-# Muse Social Media Dashboard
+# Muse Growth OS
 
-**Seu painel inteligente de criação de conteúdo, análise de Instagram, inteligência competitiva e automação de marketing, dentro da Muse AI, da Meta.**
+### AI-Powered Marketing Operating System for Meta Muse
 
-[![Plataforma](https://img.shields.io/badge/Platform-Muse%20AI-0866FF)](https://muse.ai/)
-![Setup](https://img.shields.io/badge/Instalação-sem%20programação-brightgreen)
-![Status](https://img.shields.io/badge/Status-em%20evolução-orange)
-[![Autor](https://img.shields.io/badge/Autor-Thalison%20Jardim-black)](https://github.com/Thalisonjardim)
+**Transforme a Muse, a inteligência artificial da Meta, na sua central de marketing, criação de conteúdo, inteligência competitiva e crescimento digital.**
 
-Criei o **Muse Social Media Dashboard** para reunir em um único lugar o trabalho que normalmente exige várias ferramentas: pesquisar tendências, acompanhar concorrentes, analisar desempenho, planejar conteúdos, produzir criativos e organizar a publicação.
+![No code](https://img.shields.io/badge/No%20Code-Instalação%20simples-16a34a)
+![Platform](https://img.shields.io/badge/Platform-Meta%20Muse-0866FF)
+![Modules](https://img.shields.io/badge/Modules-13-7c3aed)
+[![Creator](https://img.shields.io/badge/Creator-Thalison%20Jardim-111827)](https://github.com/Thalisonjardim)
 
-O projeto é independente, desenvolvido por **Thalison Jardim**, e foi pensado para qualquer criador de conteúdo, social media, empreendedor, agência, profissional de marketing ou empresa, independentemente do nicho.
+[Instale em 3 passos](#instale-em-3-passos) · [Descubra as funcionalidades](#13-módulos-um-único-ecossistema) · [Integrações](#expanda-com-as-ferramentas-que-você-já-utiliza) · [English](#english)
 
-> **Não precisa saber programar.** Você pode baixar este pacote, enviar os arquivos para a Muse, pedir que ela instale o painel e confirmar as configurações que ela identificar. A Muse recria o dashboard dentro da sua própria conta, adaptado à sua identidade e às ferramentas que você utiliza.
+Imagine abrir um único painel e saber **o que publicar, por que publicar, o que está viralizando no seu nicho e quais conteúdos estão realmente trazendo resultados**. Escolha uma oportunidade e transforme-a em um carrossel, imagem, roteiro de Reel, post para LinkedIn ou artigo de blog.
 
-**[Como instalar](#instalação-em-3-passos)** · **[Funcionalidades](#o-que-você-pode-fazer)** · **[Integrações](#integrações)** · **[Status](#status-e-limitações)**
+Tudo isso dentro da própria Muse. Sem precisar programar, contratar um desenvolvedor ou montar uma infraestrutura.
 
-## O que você pode fazer
+Criei o **Muse Growth OS** para transformar a capacidade de pesquisa, análise, criação e automação da Muse em uma experiência organizada, visual e personalizada para quem quer crescer nas redes sociais. O projeto é independente, criado por **Thalison Jardim**, para criadores, social medias, empreendedores, agências e empresas de qualquer nicho.
 
-| Módulo | Funcionalidades |
+## Por que usar o Muse Growth OS?
+
+- **Uma central para toda a operação:** da descoberta da oportunidade até a publicação e a análise dos resultados.
+- **Inteligência competitiva:** acompanhe concorrentes, descubra tendências e transforme referências em ideias originais.
+- **Criação com a sua identidade:** a IA conhece seu perfil, nicho, linguagem, cores, estilo de conteúdo e referências visuais.
+- **Automação com controle:** deixe a pesquisa e a organização recorrentes a cargo da IA, mantendo a aprovação editorial.
+- **Sem ferramentas pagas obrigatórias:** utilize o próprio ecossistema da Meta para começar; adicione integrações conforme sua necessidade.
+- **Instalação no-code:** qualquer pessoa que utilize a Muse pode solicitar a montagem do seu painel, sem terminal, servidor ou código.
+
+## A força da Muse, sem intermediários
+
+O grande diferencial deste projeto é aproveitar diretamente os recursos que a Muse já possui.
+
+A Muse integra o ecossistema da Meta e oferece recursos nativos de pesquisa, geração de imagens, tarefas recorrentes, análise de dados, personalização e construção de painéis. Conecte suas contas e trabalhe com os recursos de Instagram, Facebook, Threads e demais serviços Meta que a Muse integra, sem precisar adquirir um agendador para operar dentro desse ecossistema.
+
+O fluxo principal deste painel inclui publicação e agendamento nativos de Instagram e Facebook. Outras ações do ecossistema, como publicação no Threads, podem ser incorporadas com os respectivos recursos nativos; cada formato segue o suporte da plataforma. WhatsApp e Messenger têm suas próprias possibilidades de interação e não equivalem a publicação automatizada em grupos.
+
+Se o seu foco está nas redes da Meta, **não é necessário pagar por mLabs, WoopSocial ou outro serviço de agendamento**. As ferramentas externas são expansões opcionais, não pré-requisitos para o painel. O uso da Muse segue os limites e condições do próprio serviço.
+
+Conheça a Muse em [muse.ai](https://muse.ai/) e veja a [apresentação oficial da Meta para pequenas e médias empresas](https://about.fb.com/br/news/2026/12/coloque-o-trabalho-em-dia-e-faca-seu-negocio-crescer-com-o-muse-para-pmes/).
+
+## Da descoberta ao crescimento
+
+```mermaid
+flowchart TD
+    A[Analytics e concorrentes] --> B[Ideias e oportunidades]
+    C[Radar de notícias] --> B
+    D[Virais e links externos] --> B
+    B --> E[Criação com IA]
+    E --> F[Carrossel / Imagem / Reel / LinkedIn / Blog]
+    F --> G[Revisão e aprovação]
+    G --> H[Publicação e distribuição]
+    H --> I[Análise dos resultados]
+    I --> A
+    H --> J[Newsletter semanal]
+```
+
+## 13 módulos. Um único ecossistema.
+
+| Módulo | O que você ganha |
 | --- | --- |
-| Analytics | Acompanhar seguidores, publicações, impressões, visualizações de Reels, gráficos e tendências; comparar os melhores e piores posts próprios e dos concorrentes. |
-| Aprovações | Revisar materiais, editar, aprovar ou descartar conteúdos antes de publicar ou agendar. |
-| Ideias | Receber sugestões baseadas em notícias, concorrentes, análise da IA e tarefas importadas; pesquisar e adaptar links ou textos externos. |
-| Busca de Virais | Encontrar Reels, carrosséis e imagens de alto desempenho; guardar o link original e transformar referências em novas ideias. |
-| Posts | Gerar carrosséis, imagens únicas, legendas e versões para LinkedIn; revisar prévias, baixar criativos e acompanhar publicação. |
-| Esteira | Organizar roteiros, responsáveis e produção de vídeo pelas etapas Gravar, Gravado, Editado e Postado. |
-| Radar | Buscar notícias automaticamente, detectar oportunidades, validar fontes, eliminar duplicatas e transformar notícias em conteúdo sob demanda. |
-| Comunidade | Acompanhar comentários, mensagens e novos seguidores; enviar conteúdo aprovado para grupos e canais do Telegram, quando conectado. |
-| Automações | Configurar pesquisas recorrentes, relatórios, stories, respostas e mensagens quando suportadas pelas conexões. |
-| Regras | Personalizar identidade visual, tom de voz, critérios editoriais e regras de produção. |
-| Tráfego Pago | Consultar indicadores de campanhas Meta Ads, como investimento, alcance, impressões e cliques, com a conta conectada. |
-| Newsletter | Criar uma edição semanal com as notícias publicadas nos últimos sete dias, revisar a prévia e enviar aos assinantes após aprovação. |
-| Conectores | Administrar integrações, verificar estados de conexão e identificar recursos pendentes. |
+| **Analytics** | Entenda sua performance, compare concorrentes e descubra o que funciona. |
+| **Aprovações** | Controle editorial: revise, ajuste, aprove ou descarte antes de publicar. |
+| **Ideias** | Um banco inteligente de pautas, ganchos, referências e sugestões de conteúdo. |
+| **Busca de Virais** | Encontre posts de alto desempenho e transforme referências em novas abordagens. |
+| **Posts** | Crie, edite, visualize, exporte e distribua conteúdos completos. |
+| **Esteira** | Organize roteiros, responsáveis, gravação, edição e publicação de vídeos. |
+| **Radar** | Descubra notícias e oportunidades relevantes automaticamente. |
+| **Comunidade** | Centralize interações e distribua conteúdo em grupos e canais do Telegram. |
+| **Automações** | Delegue pesquisas recorrentes, relatórios, stories e fluxos repetitivos. |
+| **Regras** | Ensine à IA como sua marca deve falar, criar e se posicionar. |
+| **Tráfego Pago** | Acompanhe campanhas, investimento e indicadores do Meta Ads. |
+| **Newsletter** | Transforme conteúdos publicados em uma edição semanal personalizada. |
+| **Conectores** | Expanda o painel com os serviços que já fazem parte do seu trabalho. |
 
-### Inteligência competitiva e Analytics
+### 01 — Analytics e inteligência competitiva
 
-- Monitore perfis concorrentes e referências do seu nicho.
-- Compare formatos, temas e publicações de melhor e pior desempenho.
-- Explore dados por período e obtenha recomendações sobre o que repetir, melhorar ou evitar.
-- Consulte links e prévias de posts analisados, com métricas reais quando disponíveis.
-- Identifique ideias de Reels, carrosséis e imagens com base em evidências, não em métricas inventadas.
+Não se limite a olhar números. Entenda o que eles significam para sua próxima decisão.
 
-O modelo contempla janelas de até 365 dias, condicionadas às fontes de dados. O histórico superior a 90 dias da conta própria depende do agendador; não há garantia de dados equivalentes de concorrentes.
+- Analise seguidores, publicações, impressões, visualizações de Reels e evolução do perfil.
+- Compare os melhores e piores conteúdos da sua conta e dos perfis concorrentes.
+- Investigue formatos, temas, ganchos, frequência e estratégias que apresentam resultados.
+- Consulte gráficos, prévias, métricas e links das publicações.
+- Receba insights práticos sobre o que continuar fazendo, o que melhorar e o que evitar.
+- Explore períodos de até 90 dias com os dados nativos e amplie o histórico da conta própria até 180 ou 365 dias com uma fonte de dados compatível. A disponibilidade histórica dos concorrentes é diferente.
+- Configure metas de seguidores e visualizações se desejar.
 
-### Radar de notícias e adaptação de conteúdos
+O painel considera publicações realizadas dentro do período escolhido e não inclui métricas inventadas ou posts antigos indevidamente na comparação.
 
-O radar foi projetado para pesquisar notícias relevantes a cada quatro horas, além da atualização manual. Ele reúne fontes, identifica histórias duplicadas, prioriza oportunidades e explica por que um assunto interessa ao seu público.
+### 02 — Radar automático de notícias
 
-Você também pode colar um link ou texto de uma publicação, notícia ou Reel acessível. A IA pesquisa o contexto, guarda a referência e propõe uma abordagem original para seu perfil. Respeite direitos autorais, atribuição e permissões: adaptar não significa copiar o material de terceiros.
+Enquanto você trabalha, o Radar pesquisa oportunidades no seu nicho. O fluxo padrão é de uma varredura a cada quatro horas, além de consultas manuais.
 
-### Criação de conteúdo com IA
+A IA reúne notícias, verifica fontes e datas, identifica histórias repetidas, destaca as mais relevantes, explica o impacto para seu público e sugere ângulos editoriais. Você recebe alertas de oportunidades e escolhe o que merece virar conteúdo.
 
-A partir de uma notícia ou ideia selecionada, você pode solicitar:
+**Uma notícia selecionada pode alimentar toda a sua produção:** carrossel, imagem única, roteiro, LinkedIn e blog, sem refazer a pesquisa para cada canal.
 
-- Carrosséis com identidade visual personalizada, capa e cards internos, legenda e prévia.
-- Imagens únicas para redes sociais.
-- Texto completo e imagem de capa para LinkedIn.
-- Artigos de blog com fontes, análise, categoria e imagem destacada.
-- Roteiros humanizados de Reels, com gancho, falas, tempo, textos de tela e sugestões de edição.
+### 03 — Busca de virais e adaptação de qualquer referência
 
-O modelo de carrossel prevê exportação em PNG de 1080 × 1350 px e download dos slides em ZIP. A integração com Canva pode apoiar a produção visual conforme os recursos disponíveis. A personalização pode utilizar referências de rosto fornecidas com autorização, para criar capas mais consistentes com a pessoa que representa a marca. O resultado deve ser revisado antes da publicação.
+Descubra o que está chamando atenção no seu mercado. A busca monitora concorrentes e perfis semelhantes, com filtros de relevância e desempenho, preservando o link original.
 
-A esteira contempla roteiros de 60 a 90 segundos e produção humana. A geração de vídeo pela Muse ou por ferramentas externas é uma possibilidade de extensão; não é uma função de renderização de vídeo autônoma entregue neste pacote.
+Encontrou um Reel, carrossel, post ou notícia interessante fora do painel? Cole o link ou texto, escolha o formato e peça à Muse para pesquisar e adaptar. A ideia volta com contexto, gancho, abordagem e direcionamento para a sua marca.
 
-### Publicação, newsletter e automações
+A proposta é aprender com o que funciona e criar algo original, respeitando direitos autorais, permissões e as fontes.
 
-O fluxo de publicação possui três etapas: selecionar destinos, ajustar marcações e confirmar se o conteúdo será publicado imediatamente ou agendado. O painel prevê registro de status e links quando devolvidos pelo serviço.
+### 04 — Uma agência criativa dentro da Muse
 
-A newsletter prepara uma seleção semanal de notícias publicadas, com identidade visual da marca, lista de assinantes e agendamento configurável. O envio é realizado após aprovação e depende de um provedor de e-mail conectado. Utilize apenas contatos com autorização e respeite os limites do serviço.
+Selecione uma pauta, escolha o formato e gere materiais de acordo com a sua identidade.
 
-As automações podem apoiar tarefas repetitivas, como varredura do Radar, relatórios semanais, stories e interações permitidas. A aprovação humana continua sendo a regra para os conteúdos destinados às redes sociais. O envio automático ao blog é opcional, sujeito a configuração e teste.
-
-## Instalação em 3 passos
-
-### 1. Baixe o pacote
-
-Acesse o botão verde **Code** neste repositório e escolha **Download ZIP**. Extraia os arquivos. Não precisa usar terminal, Git, Docker, VPS, npm ou instalar uma linguagem de programação para importar o modelo na Muse.
-
-### 2. Envie os arquivos para a Muse
-
-Abra [muse.ai](https://muse.ai/) ou o aplicativo Muse, inicie uma conversa e anexe os arquivos do pacote (especialmente [PROMPT.md](PROMPT.md), [VARIAVEIS.md](VARIAVEIS.md), identidade, modelos, esquema de dados, skills e conectores). Se a Muse conseguir ler o repositório diretamente, você também pode fornecer seu link.
-
-Copie e envie esta instrução:
-
-> Instale o Muse Social Media Dashboard na minha conta utilizando os arquivos anexados. Leia o PROMPT.md e o VARIAVEIS.md e siga a importação inteligente em três etapas. Detecte minha marca, meu nicho, Instagram, identidade visual, tom de voz, referências, concorrentes e conexões disponíveis. Mostre o que encontrou para eu confirmar. Substitua todos os exemplos pelas minhas informações, monte as 13 abas, adapte as skills e configure apenas as integrações autorizadas. Se algum dado não estiver disponível, pergunte somente o necessário. Teste os módulos e sinalize o que estiver pendente. Não publique, envie mensagens nem altere contas sem minha autorização.
-
-### 3. Confirme e personalize
-
-A Muse tenta identificar seu perfil, site, publicações, identidade visual, público e ferramentas existentes. Você revisa as informações detectadas, aprova um exemplo visual, informa apenas o que falta e conecta os serviços desejados.
-
-Comece com uma notícia, um carrossel de teste e uma análise do perfil. Verifique os módulos antes de ativar automações e publicar.
-
-**É um processo guiado, feito para pessoas sem experiência técnica.** O tempo e a disponibilidade dependem da sua conta, do acesso à Muse e das integrações escolhidas.
-
-## Integrações
-
-| Serviço | Para que serve | É obrigatório? |
-| --- | --- | --- |
-| Muse AI / Meta | Ambiente do dashboard, IA, Instagram e Facebook conectados | Muse é necessária para este modelo |
-| Meta Ads / Business Manager | Dados de tráfego pago | Não |
-| mLabs, WoopSocial ou outro agendador compatível | Publicar e agendar em redes como LinkedIn, TikTok e YouTube, conforme suporte | Não |
-| ClickUp ou Trello | Importação de ideias e organização da produção | Não |
-| Canva | Referência visual e apoio à criação de materiais | Não |
-| WordPress | Publicação de artigos no blog | Não |
-| Gmail, Outlook, Hotmail ou outro provedor | Envio de newsletter | Não |
-| Telegram / BotFather | Envio de conteúdo aprovado a grupos e canais autorizados | Não |
-| Git / GitHub | Versionamento e distribuição do pacote | Não para utilizar o painel |
-
-A arquitetura permite substituir ferramentas conforme os conectores oferecidos pela Muse, APIs ou servidores MCP compatíveis. Conectores alternativos precisam ser configurados e testados; não é garantido que qualquer plataforma seja compatível automaticamente.
-
-### Posso usar gratuitamente?
-
-O modelo não exige contratar mLabs, ClickUp ou outro agendador pago para começar. Quem trabalha apenas com Instagram e Facebook pode utilizar a conexão nativa da Meta, quando disponível na Muse. Ferramentas adicionais podem ter planos gratuitos, limites, custos ou exigências próprios. O custo de uso da Muse e a disponibilidade de recursos também dependem da conta e da região.
-
-## Como o projeto está organizado
-
-| Arquivo | Finalidade |
+| Formato | Entrega |
 | --- | --- |
-| [PROMPT.md](PROMPT.md) | Especificação principal para a Muse reconstruir o painel. |
-| [VARIAVEIS.md](VARIAVEIS.md) | Lista de configurações que a instalação detecta e confirma. |
-| [IDENTIDADE.md](IDENTIDADE.md) | Modelo de identidade, público e posicionamento. |
-| [MODELO-CARROSSEL.md](MODELO-CARROSSEL.md) | Referência para a criação de carrosséis. |
-| [PALAVRAS-CHAVE-SEO.md](PALAVRAS-CHAVE-SEO.md) | Modelo de palavras-chave e direcionamento editorial. |
-| [ESQUEMA-DADOS.md](ESQUEMA-DADOS.md) | Especificação das estruturas de dados. |
-| [skills/](skills/) | Instruções reutilizáveis de carrosséis e roteiros humanizados. |
-| [conectores/](conectores/) | Documentação das integrações e seus requisitos. |
-| [LEIA-ME.md](LEIA-ME.md) | Guia de instalação detalhado. |
+| Carrossel | Capa, cards, textos, composição visual, legenda, prévia e exportação em PNG/ZIP. |
+| Imagem única | Criativo adaptado ao estilo da marca, pronto para revisão. |
+| LinkedIn | Imagem de capa e texto completo, escrito para a plataforma. |
+| Blog | Artigo completo, análise, fontes, SEO, categoria e imagem destacada. |
+| Reel | Roteiro humanizado, gancho inicial, falas, tempo, textos de tela e orientação de edição. |
+| Stories | Adaptação de conteúdo para formato vertical e fluxos de distribuição. |
 
-## Status e limitações
+**Identidade visual e rosto personalizados:** a Muse aprende com os seus conteúdos, identifica paleta, tipografia, estilo de capa e tom de voz. Com referências autorizadas, pode criar capas com a pessoa que representa a marca e buscar consistência visual entre publicações.
 
-O projeto é um **pacote portátil de especificações, prompts, skills e modelos**, e não o código-fonte de uma aplicação web independente. A Muse é responsável por interpretar as instruções e reconstruir a interface e os fluxos na conta de cada usuário.
+O padrão de referência utiliza carrosséis de 1080 × 1350 px, com download dos cards numerados em ZIP. A criação pode aproveitar a geração de imagens da própria Muse e o Canva como recurso complementar de produção e edição.
 
-O painel está em evolução. Nem todas as funcionalidades e integrações estão funcionando ou foram validadas ponta a ponta. Recursos descritos podem representar o comportamento planejado, não uma garantia de funcionamento imediato. Integrações de publicação, Telegram, WordPress, e-mail, agendadores e tarefas devem ser testadas individualmente. O acesso a métricas e a conteúdos externos depende das permissões, APIs e disponibilidade das plataformas. Não são incluídos dados reais da instalação original, credenciais ou um painel executável pronto.
+### 05 — Esteira de vídeos e produção
 
-## Segurança e privacidade
+Transforme ideias em roteiros de 60 a 90 segundos, com instruções de gravação, edição, textos na tela, gancho e fechamento. Organize a equipe e os responsáveis por tema.
 
-Não envie senhas, tokens, fotos privadas ou listas de assinantes ao GitHub. Use os mecanismos seguros de conexão da Muse, permissões mínimas e contas autorizadas. Revise conteúdo e métricas antes de tomar decisões, mantenha aprovação humana para publicação e envie mensagens somente a destinatários autorizados.
+**Gravar → Gravado → Editado → Postado**
 
-## Autor e comunidade
+Use os recursos criativos de vídeo da Muse em fluxos complementares, ou combine os roteiros com Canva e outras ferramentas de edição. A renderização automática completa de vídeos não faz parte da esteira implementada na especificação atual.
 
-**Thalison Jardim** — [@Thalisonjardim](https://github.com/Thalisonjardim)
+Conecte ClickUp, Trello ou outro gerenciador compatível para importar pautas, criar tarefas com responsáveis e centralizar a produção sem abandonar seu fluxo de trabalho.
 
-Criei este projeto para tornar inteligência de conteúdo e automação de marketing mais acessíveis, sem exigir conhecimento de programação.
+### 06 — Publicação multicanal com aprovação
 
-Se o painel ajudar você, deixe uma estrela no repositório. Sugestões, relatos de erros e experiências de instalação podem ser compartilhados nas [Issues](https://github.com/Thalisonjardim/painel-instagram-portatil/issues).
+Aprove seu material, selecione as redes, ajuste as marcações e escolha publicar agora ou agendar.
 
-Projeto independente, sem vínculo oficial ou endosso da Meta. Muse, Instagram e demais marcas pertencem aos respectivos titulares.
+Instagram e Facebook utilizam os recursos nativos da Muse. Para expandir a distribuição a TikTok, LinkedIn, YouTube e outras redes externas, conecte um agendador compatível. O conteúdo é adaptado para cada canal; por exemplo, o LinkedIn recebe sua própria versão em prosa e imagem de capa.
+
+O painel registra os estados de publicação e links retornados pelas plataformas, sem confundir materiais pendentes com conteúdos publicados.
+
+### 07 — Tráfego pago em um só lugar
+
+Conecte a conta Meta Ads e acompanhe o desempenho do investimento em mídia: alcance, impressões, cliques, gastos e outros indicadores fornecidos pela conta.
+
+Compare períodos, investigue resultados e utilize a análise da Muse para identificar oportunidades de melhoria. Alterações em campanhas ou orçamento exigem autorização.
+
+### 08 — Newsletter semanal automatizada
+
+Transforme as melhores notícias publicadas nos últimos sete dias em uma edição semanal com a identidade da sua marca.
+
+Defina o dia e o horário de preparação, gerencie os assinantes, revise a prévia e aprove o envio. A automação organiza a edição e o provedor conectado faz a distribuição. Use somente contatos autorizados.
+
+### 09 — Telegram e comunidade
+
+Centralize a fila de comentários, mensagens e novos seguidores, de acordo com os recursos das contas conectadas. Utilize um bot do Telegram para compartilhar conteúdo aprovado diretamente em seus grupos e canais.
+
+O bot pode ser criado gratuitamente pelo BotFather e não exige um agendador pago.
+
+### 10 — Automações que trabalham por você
+
+Configure pesquisas de notícias, relatórios periódicos, adaptação de stories, mensagens e respostas suportadas, além de rotinas editoriais. O painel permite controlar as automações, revisar os resultados e identificar erros ou pendências.
+
+A pesquisa recorrente alimenta o Radar; você continua responsável por escolher o que será publicado. O fluxo opcional de blog pode ser automatizado depois de configurado e testado.
+
+## Instale em 3 passos
+
+**Não precisa programar. Não precisa de VPS. Não precisa de Docker. Não precisa de terminal.**
+
+1. Clique em **Code → Download ZIP** neste repositório e extraia os arquivos.
+2. Abra a [Muse](https://muse.ai/), inicie uma conversa e anexe os arquivos do pacote. Se a Muse conseguir acessar o repositório diretamente, basta fornecer o link.
+3. Envie a instrução abaixo e confirme a personalização que a Muse apresentar.
+
+```text
+Instale o Muse Growth OS na minha conta utilizando os arquivos do repositório.
+Leia PROMPT.md e VARIAVEIS.md, monte as 13 abas e personalize tudo para
+minha marca, nicho, Instagram, identidade visual, público, concorrentes
+e ferramentas já conectadas. Identifique o que puder automaticamente,
+mostre um exemplo visual e peça confirmação apenas do que for necessário.
+Configure as skills, teste os módulos e informe integrações pendentes.
+Não publique nem envie mensagens sem minha autorização.
+```
+
+### O painel aprende com você
+
+A instalação inteligente identifica o perfil, bio, publicações, cores, estilo de carrossel, site, blog, palavras-chave, tom de voz, concorrentes e conexões já existentes. Quando houver informações faltando, você só precisa completar esses dados.
+
+O objetivo é que qualquer pessoa, mesmo sem conhecimento técnico, consiga montar sua própria central de marketing. Você não recebe um painel genérico: recebe uma estrutura que a Muse reconstrói para o seu negócio.
+
+## Expanda com as ferramentas que você já utiliza
+
+| Ferramenta | Finalidade |
+| --- | --- |
+| Muse / Meta | IA, pesquisa, criação, automações, painel e conexões nativas. |
+| Instagram / Facebook | Analytics, conteúdo e publicação nativa. |
+| Meta Ads | Inteligência de mídia paga. |
+| Canva | Criação visual, referências, edição e apoio à produção. |
+| mLabs / WoopSocial | Agendamento e publicação em redes externas à Meta. |
+| ClickUp / Trello | Gestão de tarefas, ideias, roteiros e esteira. |
+| WordPress | Publicação de artigos no blog. |
+| Gmail / Outlook / outros | Distribuição da newsletter. |
+| Telegram | Envio a grupos e canais autorizados. |
+| APIs / MCP | Integração com serviços adicionais compatíveis. |
+
+Nenhum desses serviços externos é obrigatório para instalar o painel. Use a conexão nativa da Muse como base e expanda conforme o seu negócio, escolhendo opções gratuitas ou pagas. O WoopSocial é uma alternativa com plano gratuito, sujeito aos limites do provedor; o mLabs não é uma dependência do projeto.
+
+## Documentação
+
+| Arquivo | Conteúdo |
+| --- | --- |
+| [PROMPT.md](PROMPT.md) | Especificação completa das 13 abas e fluxos. |
+| [VARIAVEIS.md](VARIAVEIS.md) | Configurações inteligentes da instalação. |
+| [IDENTIDADE.md](IDENTIDADE.md) | Identidade e posicionamento da marca. |
+| [MODELO-CARROSSEL.md](MODELO-CARROSSEL.md) | Modelo de produção visual. |
+| [PALAVRAS-CHAVE-SEO.md](PALAVRAS-CHAVE-SEO.md) | Direcionamento editorial e SEO. |
+| [ESQUEMA-DADOS.md](ESQUEMA-DADOS.md) | Estrutura de dados e estados do painel. |
+| [skills/](skills/) | Skills de carrosséis e roteiros humanizados. |
+| [conectores/](conectores/) | Guias de conexão e integração. |
+| [LEIA-ME.md](LEIA-ME.md) | Guia rápido de instalação. |
+
+## Sobre esta versão
+
+O Muse Growth OS é distribuído como um pacote portátil de prompts, especificações, skills e modelos para a Muse reconstruir o painel dentro da conta do usuário. Não é necessário instalar um aplicativo web independente. O projeto evolui continuamente; algumas integrações e funcionalidades complementares ainda precisam de configuração e testes individuais. Não estão incluídos dados privados nem credenciais.
+
+Utilize os fluxos seguros de conexão e valide a instalação antes de ativar publicação, envio de e-mails ou outras ações externas.
+
+## Criado por Thalison Jardim
+
+Desenvolvi o Muse Growth OS para democratizar o acesso à inteligência de marketing e à automação de conteúdo, aproveitando o potencial dos agentes de IA.
+
+**Gostou do projeto? Deixe uma estrela no GitHub e compartilhe com quem utiliza a Muse.** Relate melhorias e experiências de instalação nas [Issues](https://github.com/Thalisonjardim/painel-instagram-portatil/issues).
+
+Projeto independente e comunitário, sem afiliação oficial à Meta. As marcas citadas pertencem a seus respectivos titulares.
 
 ---
 
-**English summary:** Muse Social Media Dashboard is a portable, AI-powered social media management blueprint for Meta's Muse agent. It brings together Instagram analytics, competitor monitoring, viral content discovery, AI-assisted content creation, news curation, publishing workflows, newsletters, paid media reporting and optional integrations. Download the files, upload them to Muse and ask it to build your personalized dashboard. No coding required. Some integrations are still experimental and require individual testing.
+## English
+
+**Muse Growth OS** is an AI-powered marketing operating system blueprint for Meta Muse, created by Thalison Jardim.
+
+Turn Muse into a personalized workspace for Instagram analytics, competitive intelligence, viral discovery, news monitoring, AI content creation, publishing, video production workflows, paid media analytics, newsletters and community distribution.
+
+**No code. No server. No mandatory external scheduler.** Download the repository, upload the files to Muse and ask it to install and personalize your dashboard. Use native Meta capabilities and expand with optional integrations including Canva, ClickUp, WordPress, Telegram and social media schedulers.
+
+The package includes 13 modules, customizable prompts and reusable skills. Some integrations are under development and require setup and validation. This is an independent community project, not an official Meta product.
+
+**Star this repository if you find it useful.**
