@@ -49,7 +49,7 @@ Automações do sistema, com a configuração de cada uma:
 - DM de boas-vindas a seguidores novos: `config` com `message` (texto exato definido pelo dono) e `link` (vazio). Ligada.
 - Story em toda publicação: `config` com `text` (exemplo fictício: "Novo no feed") e `link_label` (exemplo fictício: "Ver o post"). Ligada.
 - Radar para o blog WordPress: `config` com `blog_url`, `category` e `status` (exemplo fictício: "Pendente de teste"). Desligada até a conexão e o teste passarem.
-- Varredura do radar a cada 2 horas: `config` com `cadence` (exemplo fictício: "2h"). A busca é feita pela Muse no chat, sem varredura automática do painel.
+- Varredura do Radar a cada 4 horas, 6 vezes por dia: `config` com `cadence` (exemplo fictício: "4h"), por agendamento do próprio painel. O relatório semanal de segunda às 8h também é agendamento do painel.
 
 ## Carrosséis e posts (carousels)
 
@@ -194,7 +194,7 @@ Perfis acompanhados (tracked profiles): lista com `id` e `handle` de cada perfil
 
 ## Analytics
 
-O snapshot de Analytics tem período, seguidores, publicações, impressões e views de reels, mais a série diária e as métricas por post. Os blocos de insights têm melhores e piores posts do feed e de reels da marca, melhores e piores dos concorrentes, tabela de comparação e análise fixa de 90 dias com o que fazer e o que não fazer. Todos chegam pela Muse no chat, nunca puxados pelo painel.
+O snapshot de Analytics tem período, seguidores, publicações, impressões e views de reels, mais a série diária e as métricas por post. Os blocos de insights têm melhores e piores posts do feed e de reels da marca, melhores e piores dos concorrentes, tabela de comparação e análise fixa de 90 dias com o que fazer e o que não fazer. Tudo é gerado dentro do painel ao clicar em atualizar ou pedir nova análise.
 
 ## Newsletter
 
@@ -227,7 +227,7 @@ O snapshot de Analytics tem período, seguidores, publicações, impressões e v
 
 ## Comunidade (community)
 
-Fila de comentários com palavra-chave, comentários sem resposta, DMs e seguidores novos, com o estado de cada item (pendente ou resolvido). A fila começa vazia e é alimentada pela Muse no chat. A aba Comunidade existe no painel, mas a comunidade em si não existe: nada aqui menciona grupo ou link de comunidade.
+Fila de comentários com palavra-chave, comentários sem resposta, DMs e seguidores novos, com o estado de cada item (pendente ou resolvido). A fila começa vazia e é alimentada dentro do painel. A aba Comunidade existe no painel, mas a comunidade em si não existe: nada aqui menciona grupo ou link de comunidade.
 
 A aba Comunidade também gerencia as publicações em grupos e canais do Telegram, via robô do BotFather. O Instagram e o WhatsApp não publicam em grupos por fora, só o Telegram.
 
@@ -242,7 +242,7 @@ Relatórios semanais salvos, do mais novo para o mais velho, com período, melho
 
 ## Ações do painel
 
-O painel expõe ações para a Muse usar no chat. As principais, agrupadas:
+O painel expõe ações que rodam dentro dele, disparadas pelos botões das abas e pelos agendamentos do painel. As principais, agrupadas:
 
 - Leitura: `listcarousels`, `listideas`, `listnews`, `listvirals`, `listphotos`, `listpublications`, `listautomations`, `listweeklyreports`, `listcommunity`, `getsettings`, `getanalytics`, `getanalyticsinsights`, `getapprovals`, `getads`, `getnewsletter`, `getclickupconfig`, `getopportunityalerts`, `getgoals`.
 - Radar: `savenewsitems`, `anexarfonte`, `marcarmesmahistoria`, `desmarcarmesmahistoria`, `setnewsstatus`, `deletenewsitem`, `scanradar`, `savenewserror`, `backfillnewsimages`.

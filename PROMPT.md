@@ -10,8 +10,8 @@ Leia também `VARIAVEIS.md` antes de construir. A instalação usa a importaçã
 
 ## 1. Regra governante
 
-- O agendador externo serve SÓ para agendamento e publicação de posts aprovados. Nada de Analytics automático, varredura de Radar, busca de virais ou relatório automático pelo agendador ou pelo painel.
-- Toda a análise é feita pela Muse aqui no chat: Analytics, concorrentes, virais, Radar, ideias, roteiros, relatório semanal e Tráfego Pago. O painel mostra os snapshots que a Muse entrega no chat, com data e hora. Os botões "Atualizar agora", "Buscar agora" e "Pedir nova análise" só registram o pedido e deixam claro que a Muse faz o trabalho no chat.
+- O agendador externo serve SÓ para agendamento e publicação de posts aprovados. Analytics, Radar, virais e relatório rodam dentro do painel, nunca pelo agendador.
+- Tudo roda dentro do painel: buscas, atualizações e mudanças disparam ao clicar e o resultado ou o motivo do erro aparece na própria aba. Nada volta para a conversa e nada fica salvo como pedido para fazer depois no chat. Vale para Analytics, Radar, Ideias, Busca de Virais, Tráfego Pago, Comunidades, adaptações, ClickUp nos dois sentidos, Newsletter, Conectores, Automações e Regras. Enquanto trabalha, o botão mostra o andamento e a lista se atualiza sozinha.
 - Nada é criado automaticamente para encher o painel. Um carrossel só é criado quando o dono clica em "criar post" ou pede explicitamente. A Muse gera o carrossel completo, imagens e textos, sem esperar upload de arquivo. Só quando o dono disser que vai subir algo é que se acrescenta um card com o arquivo que vier.
 - Não existe limite de publicação. A marca publica todo dia, imagem, carrossel e vídeo, várias vezes por dia. Qualquer informação de limite (posts por semana, máximo de reels por dia, máximo de carrosséis densos por semana) é proposta descartada e não entra no painel nem nas regras.
 - Não existe Calendário Editorial. O Telegram existe SÓ na aba Comunidade, para gerenciar publicações em grupos e canais do Telegram, via robô do BotFather. Sem cross-post, sem CTA, sem automação de palavra-chave e sem DM de boas-vindas com link de Telegram. Não existe comunidade: nunca mencionar uma.
@@ -109,7 +109,7 @@ Especificação completa em `MODELO-CARROSSEL.md`. Resumo das regras que não mu
 - Cada ideia e cada post pronto mostra um "Publicar até", uma data limite de publicação. Depois dessa data o conteúdo fica velho, atrasado, já não encaixa mais, perdeu a data.
 - O "Publicar até" é decisão e sugestão da Muse, colocada no card pela Muse, decidindo pela data em que o conteúdo vai ficar velho, perder o hype ou passar o dia do evento. Não é cálculo automático do painel.
 - Ele aparece do lado, como selo com a nota "Sugestão da Muse". Não é editável: sem campo para editar, sem botão para alterar o prazo, em ideias, posts e notícias do Radar. Só leitura.
-- Quando a data limite passar, a ideia ou o post fica marcado como vencido e as ações de aprovar e publicar ficam bloqueadas no painel.
+- Quando a data limite passar, a ideia ou o post fica marcado como vencido, mas isso não bloqueia nada: o painel só avisa que passou da sugestão da Muse e libera aprovar, publicar e virar post, para o dono publicar se quiser.
 
 ## 11. Ideias
 
@@ -118,6 +118,10 @@ Especificação completa em `MODELO-CARROSSEL.md`. Resumo das regras que não mu
 - Uma ideia que já foi publicada não volta para a lista. Antes de mostrar uma ideia, verificar no Instagram da marca e na fila de publicações do painel se aquele tema já foi publicado. Se já foi, não colocar a ideia de novo.
 - Ordenação padrão: os mais novos primeiro. Opção de trocar a ordenação por data, relevância, prazo de publicação ou tema.
 - Os temas em destaque na aba Ideias são clicáveis: o clique abre o detalhe da notícia dentro da aba, sem trocar de aba, e há botões para abrir no Radar, em Posts ou na Esteira.
+- Botão "Pesquisar link ou texto" ao lado de "Buscar agora" e "Nova ideia": a pessoa cola um link, um texto que chegou para ela, ou os dois, escolhe o formato, reel, carrossel ou imagem única, e toca em "Pesquisar e adaptar". A pesquisa roda dentro do painel, lê o material, confere as informações nas fontes e a ideia completa entra marcada como "Do seu link ou texto", com o link original guardado no card. Enquanto pesquisa, o andamento aparece na aba e a lista se atualiza sozinha. Se der problema, o motivo aparece ali e o material fica no campo para tentar de novo.
+- A ideia que vem dessa pesquisa aparece como a última, a mais recente, no topo do Banco de ideias, com o selo verde "Última pesquisa · a mais recente". Ao terminar, surge um alerta de notícia pronta igual ao do Radar: notificação no alto da aba Ideias, com bolinha vermelha piscando também no nome Ideias em qualquer aba. Um toque nela abre o detalhe completo da ideia e a notificação para. O alerta tem as opções de remover o alerta e de parar a notificação, para a pessoa dispensar sem precisar abrir.
+- Carrossel criado a partir de ideia ou notícia nunca nasce quebrado: título da capa em caixa alta com palavra-chave em cor, todo card interno com título, texto interno de ângulo nunca vaza para dentro do slide, último card sem pílula de seção e legenda sem fonte. Antes de entregar, os slides salvos são lidos um por um e conferidos contra o modelo.
+- Rosto de cada pessoa que aparece nas capas tem uma skill própria, com a foto enviada pelo dono como referência principal. Capa gerada sem essa foto tende a sair outra pessoa. Quando o rosto estiver em dúvida, o preview da imagem nova vai para o dono aprovar antes de trocar no painel.
 - Formulário de ideia nova completo, tudo por texto e link, sem upload: título, formato com caixinha (vídeo, carrossel ou imagem), roteiro se vídeo, texto dos slides se carrossel, informações, link de materiais, link de referência, pesquisa e fontes, data de publicação prevista. A ideia criada entra na lista com todos esses dados visíveis no detalhe.
 
 ## 12. Busca de Virais
@@ -125,7 +129,7 @@ Especificação completa em `MODELO-CARROSSEL.md`. Resumo das regras que não mu
 - A busca de virais traz conteúdo dos últimos 30 dias com mais de 500 curtidas, incluindo reels, carrosséis e imagens, cada um com o formato bem marcado no card. Nunca inventar views.
 - Ordem da busca: perfis seguidos, perfis que o dono segue, perfis semelhantes.
 - Cada viral tem o link do original. Virais adaptados viram ideias mantendo o link do original.
-- A busca é feita pela Muse no chat. O botão no painel só registra o pedido. Os virais chegam com números verificados lendo o Instagram direto.
+- A busca roda dentro do painel: clicou em "Buscar agora", a leitura dos perfis acompanhados começa na hora e os virais entram direto na aba, com formato marcado e link do original, sem repetir o que já está lá. Números verificados lendo o Instagram direto.
 - Perfis acompanhados são variáveis de instalação: até 5 concorrentes salvos no agendador, mais a lista de semelhantes que a Muse acompanha na análise, sem cadastrar no agendador.
 
 ## 13. Radar
@@ -136,7 +140,7 @@ Especificação completa em `MODELO-CARROSSEL.md`. Resumo das regras que não mu
 - Ordenar por momento e dia, os mais novos em cima, com opção de ordenar por relevância e tema. Itens do plano aparecem primeiro, com selo DO PLANO, e nunca entram em automação.
 - Notícia forte e muito relevante ganha selo e bolinha piscando no card. A bolinha só para de piscar quando a pessoa abrir a notícia e descartar, avançar para virar post ou marcar como Aguardar. Aguardar guarda o item sob o filtro Aguardando, com opção de voltar para aprovar.
 - O alerta de oportunidade pisca na aba lateral com a contagem e para de piscar quando o alerta é visto no Radar. O clique abre o detalhe da notícia dentro do painel, com resumo, fato confirmado, por que importa, ângulo, fontes e ações, sem ir ao site. O alerta só some ao descartar, virar post ou parar de notificar aquele tema específico.
-- A busca do Radar é feita pela Muse no chat, a cada 2 horas ou quando o dono pedir. O painel nunca busca sozinho. A Muse lê o Radar atual, deduplica por história, busca fontes novas e entrega os itens novos com título, resumo, por que importa, fonte, link e data reais.
+- A busca do Radar roda dentro do painel, a cada 4 horas, 6 vezes por dia, por agendamento do próprio painel ou quando o dono clicar para atualizar. Deduplica por história e os itens novos entram direto na aba, com título, resumo, por que importa, fonte, link e data reais.
 
 ## 14. Analytics
 
@@ -145,7 +149,7 @@ Especificação completa em `MODELO-CARROSSEL.md`. Resumo das regras que não mu
 - Gráficos com legenda das cores, com o nome de cada série ao lado da sua cor. Visual simples, com hierarquia clara e menos densidade, sem tirar nenhum dado.
 - Ao passar o mouse nos gráficos, um painel fixo e estável abaixo dos gráficos mostra o preview do post daquele resultado, com imagem, números completos e link para abrir o post.
 - Melhores e piores posts da marca e dos concorrentes, em cards, com a regra da janela escrita na seção: só entram posts publicados dentro da janela do período, com o resultado que tiveram naquela janela. Post publicado antes da janela que ganhou curtida ou view dentro dela não aparece.
-- Seção fixa de análise de 90 dias com o que fazer e o que não fazer, feita pela Muse no chat, não pelo painel. O botão de pedir nova análise só registra o pedido.
+- Seção fixa de análise de 90 dias com o que fazer e o que não fazer. "Atualizar agora" e "Nova análise" disparam o trabalho dentro do painel e o resultado aparece na aba, sem voltar para a conversa.
 - Metas de seguidores e views por semana são opcionais e só existem se o dono aprovar e salvar. Sem meta aprovada, os campos ficam zerados.
 
 ## 15. Esteira e ClickUp
@@ -154,7 +158,7 @@ Especificação completa em `MODELO-CARROSSEL.md`. Resumo das regras que não mu
 - Cada card da Esteira tem Editar e Excluir. Excluir apaga de vez, com confirmação, sem lixeira e sem ir para outra aba.
 - O card da Esteira tem campo de link da música, clicável, e mostra o estado do envio e o link da tarefa criada.
 - Integração com o ClickUp, nos dois sentidos, opcional. O Trello fica em aberto como alternativa.
-  - Ideias que vêm do ClickUp: na aba Ideias, o cartão "Ideias que vem do ClickUp" permite escolher a lista fonte, salvar e pedir a leitura. Tarefas lidas pela Muse entram como ideias para aprovação, com origem "Do ClickUp", montadas com título, descrição, materiais, música, quem grava, pesquisa e link da tarefa, sem duplicar o que já foi importado.
+  - Ideias que vêm do ClickUp: na aba Ideias, o cartão "Ideias que vem do ClickUp" permite escolher a lista fonte, salvar e pedir a leitura. Tarefas lidas dentro do painel entram como ideias para aprovação, com origem "Do ClickUp", montadas com título, descrição, materiais, música, quem grava, pesquisa e link da tarefa, sem duplicar o que já foi importado.
   - Ideia para a Esteira vai para o ClickUp: quando uma ideia vai para a Esteira, a Muse cria a tarefa no ClickUp marcando quem grava, com a descrição completa e o link da música. O cartão de envio na Esteira permite escolher a lista que recebe as tarefas de gravação.
 - A conexão do ClickUp usa token pessoal da API, gerado no ClickUp em avatar, Settings, Apps, API Token, Generate. O token entra só pelo fluxo seguro da Muse, nunca no chat e nunca na tela do painel.
 
@@ -173,7 +177,7 @@ Especificação completa em `MODELO-CARROSSEL.md`. Resumo das regras que não mu
 - A edição da semana é o resumo das notícias mais relevantes publicadas nos últimos 7 dias. A prévia mostra como o e-mail vai ficar, no visual da marca.
 - A lista de e-mails começa vazia. Os e-mails chegam por arquivo ou lista colada no chat, sem limite prático de quantidade no envio para a Muse. O limite de envio é o do provedor de e-mail: conta comum de Gmail envia cerca de 500 por dia. Para listas grandes, usar ferramenta própria de newsletter.
 - Agendamento semanal: dia da semana e hora configuráveis dentro da aba. Com a automação ligada, a Muse prepara a edição naquele dia e hora e deixa na aba para aprovação. Nada é enviado sem aprovação.
-- Aprovar registra o pedido e o envio é feito pela Muse no chat. O e-mail remetente é variável de instalação: Gmail, Hotmail, Outlook ou outro e-mail conectado.
+- Aprovar envia dentro do painel. Se o envio falhar, "Enviar agora" tenta de novo na própria aba. O e-mail remetente é variável de instalação: Gmail, Hotmail, Outlook ou outro e-mail conectado. Sem e-mail conectado, a aba mostra isso sem fingir que enviou.
 
 ## 18. Automações
 
@@ -183,7 +187,7 @@ Especificação completa em `MODELO-CARROSSEL.md`. Resumo das regras que não mu
   - DM de boas-vindas a seguidores novos: ligada. Mensagem definida pelo dono, sem menção a comunidade. O texto exato é variável de instalação.
   - Story em toda publicação: ligada. Texto curto, capa adaptada para 9:16, adesivo de link para o post.
   - Radar para o blog WordPress: desligada até a conexão e o teste passarem. Quando ligada, envia as notícias automaticamente para o blog.
-  - Varredura do radar a cada 2 horas: a busca é feita pela Muse no chat, sem varredura automática do painel. O mecanismo real é a tarefa agendada da Muse, não o painel.
+  - Varredura do Radar a cada 4 horas, 6 vezes por dia, para economizar token e relatório semanal de segunda às 8h: agendamentos do próprio painel, silenciosos, sem mensagem na conversa.
 - A automação da newsletter fica dentro da aba Newsletter, não na aba Automações.
 
 ## 19. Regras

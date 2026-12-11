@@ -102,7 +102,7 @@ Com isso ela entende o SEO e as palavras-chave da marca, o que é importante par
 
 - A detecção mostrou tudo que encontrou e você confirmou, com o carrossel de exemplo no estilo da conta.
 - A aba Conectores mostra a situação real de cada ferramenta, com uma explicação simples do que a Muse faz sozinha e do que precisa de ferramenta externa.
-- O "Publicar até" aparece como um selo com "Sugestão da Muse", sem campo para editar.
+- O "Publicar até" aparece como um selo com "Sugestão da Muse", sem campo para editar. Se vencer, o painel só avisa e libera publicar, sem bloquear.
 - O fluxo de publicar tem 3 passos, com o botão Publicar só no passo 3, e o cancelamento voltando ao passo 1.
 - Um carrossel de teste criado com um clique a partir de uma notícia, no modelo aprovado.
 - Nenhum travessão em nenhuma tela, roteiro, slide ou legenda. Travessão é aquele traço comprido. Use ponto, vírgula ou dois-pontos no lugar.

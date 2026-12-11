@@ -8,8 +8,8 @@ Legenda: **[EXEMPLO]** é um valor da Neo, para trocar. **[VARIÁVEL]** é um ca
 
 ## Regra nova (vale para o painel)
 
-- O agendador externo serve SÓ para agendamento e publicação de posts aprovados. Nada de análise automática pelo agendador ou pelo painel.
-- Toda a análise é feita pela Muse no chat: Analytics, concorrentes, virais, Radar, ideias, roteiros, relatório semanal e Tráfego Pago. O painel mostra os snapshots que a Muse entrega no chat, com data e hora. Os botões de atualizar só registram o pedido.
+- O agendador externo serve SÓ para agendamento e publicação de posts aprovados. Nada de análise automática pelo agendador: quem busca e atualiza é o painel.
+- Tudo roda dentro do painel: buscas, atualizações e mudanças disparam ao clicar e o resultado ou o erro aparece na própria aba. Nada volta para a conversa e nada fica salvo como pedido para fazer depois no chat.
 - O agendador é trocável e o mLabs é opcional. Opções: mLabs, WoopSocial (woopsocial.com, gratuito no plano free, com 2 contas e posts ilimitados, em 9 redes, incluindo Instagram, Facebook, TikTok e LinkedIn) ou outro.
 - A Muse, sem conectar nada de fora, já publica no Instagram, no Facebook e em tudo que é da Meta. TikTok, LinkedIn, YouTube e outras redes fora da Meta precisam do agendador.
 
@@ -56,7 +56,7 @@ Legenda: **[EXEMPLO]** é um valor da Neo, para trocar. **[VARIÁVEL]** é um ca
 ## 8. Agendador
 
 - Agendador configurado: `[VARIÁVEL: mLabs, WoopSocial ou outro]`. O mLabs é opcional, não obrigatório.
-- O agendador serve SÓ para agendamento e publicação de posts aprovados. Toda análise é feita pela Muse no chat.
+- O agendador serve SÓ para agendamento e publicação de posts aprovados. A análise roda dentro do painel.
 
 ## 9. Perfis acompanhados
 
@@ -75,7 +75,7 @@ Legenda: **[EXEMPLO]** é um valor da Neo, para trocar. **[VARIÁVEL]** é um ca
 ## 12. Tráfego Pago
 
 - Meta Business Manager: `[VARIÁVEL: conectado ou pendente]`. Conta de anúncios: `[VARIÁVEL: nome da conta]`.
-- A análise de Tráfego Pago também é feita pela Muse no chat. O painel mostra o snapshot entregue pela Muse, com data. Ações de pausar ou escalar são só sugestões, salvo pedido explícito do dono.
+- A análise de Tráfego Pago roda dentro do painel, com seletor de janela de tempo igual ao do Analytics. Ações de pausar ou escalar são só sugestões, salvo pedido explícito do dono.
 
 ## 13. Radar, fontes
 

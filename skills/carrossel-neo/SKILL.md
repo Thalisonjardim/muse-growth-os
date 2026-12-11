@@ -4,105 +4,155 @@
 
 - Use esta skill quando for criar ou refazer um carrossel da Neo Criativa, ou um post de imagem única.
 
-- Use também quando for revisar um carrossel que saiu com texto seco, com layout torto ou fora do modelo aprovado.
+- Use também quando for revisar um carrossel que saiu com texto seco, com layout torto, com espaçamento sobrando em cima ou embaixo, ou fora do modelo aprovado.
 
-## O modelo aprovado
+## O modelo aprovado, medido no carrossel do frete grátis
 
-- O modelo é o do carrossel do frete grátis, aprovado pelo usuário em 2026-12-10, com a capa no padrão da capa de IA do Alberto.
+- O modelo é o carrossel do frete grátis com o Paulo na capa, aprovado pelo usuário em 2026-12-10, com a composição da capa de IA do Alberto. Toda medida abaixo vem desse carrossel, no formato 1080 por 1350.
 
-- O carrossel tem até 7 slides em 1080 por 1350, com fundo azul-marinho escuro nos slides internos, verde-lima nos destaques e no último card, e azul claro nas palavras de destaque dos slides escuros.
+- O carrossel tem até 7 cards. O que manda é a informação, não um número fixo. Se a informação estiver bem passada, fácil de entender o que é, por que e para que, funciona. Não é só botar card.
 
 - O arroba é sempre @neocriativa.digital, nunca @neocriativa, no rodapé dos cards, no preview, no PNG final e nas legendas.
 
-## A capa
+## Cores e estilo
 
-- A pessoa fica grande e centralizada, com a cabeça mais para cima e o corpo sumindo no escuro embaixo, e o terço inferior fica livre para o título.
+- Azul-marinho bem escuro e liso no fundo dos cards internos, sem textura. Verde-lima vivo nos destaques, nas pílulas e no fundo do último card. Azul claro nas palavras de destaque dos cards escuros, azul um pouquinho mais forte na palavra-chave da capa. Texto principal em branco nos cards escuros e em preto no último card.
 
-- O título e o subtítulo ficam um pouquinho abaixo do meio, maiores e mais encorpados, sempre completos e nunca cortados.
+- Tipografia sem serifa. Título em caixa alta, extrabold, com aspecto condensado. Texto de apoio em fonte regular ou média, bem menor que o título. Subtítulo com peso médio, nunca fino demais.
 
-- O título nunca pode ter baixo contraste com o fundo. Se a palavra-chave estiver em azul e não der para enxergar bem, troque para branco ou fortaleça o degradê escuro atrás do texto, até dar para ler com clareza.
+- Paleta restrita e minimalista: azul-marinho, verde-lima, azul claro, branco e preto. Cuidado com muitas cores.
 
-- Quando a imagem de fundo tiver alguma coisa interessante na mão do personagem, ela precisa aparecer: coloque o personagem mais alto, para a mão e o objeto ficarem visíveis e não serem cobertos pelo título ou pelo subtítulo.
+## A regra do tamanho do texto
 
-- A palavra-chave da capa fica em azul um pouquinho mais forte.
+- O tamanho do texto se mede em relação ao espaço do card e às margens, não pela quantidade de palavras. É isso que o usuário cobra: texto ajustado ao espaço, nem perdido no meio do vazio, nem apertado nas bordas.
 
-- O degradê preto sobe de baixo, um pouquinho maior e mais forte, para dar leitura ao texto, e não é sombra no texto.
+- Margens laterais iguais dos dois lados, cerca de 6 por cento da largura do card. O texto nunca encosta na borda e nunca fica colado de um lado só.
 
-- O rosto nunca muda entre os posts, e a pessoa certa nasce do tema, com Paulo no técnico e Alberto no comercial.
+- Título grande e com presença, ocupando bem a largura útil entre as margens. Se o título for curto, ele continua grande. Se o título for longo, primeiro encurte as palavras, e só depois diminua a fonte um pouco. Nunca título pequenininho perdido no card, nunca título gigante empurrando o resto para fora.
 
-- Paulo está na faixa dos 40 anos, com rosto leve, quase sem rugas e sem ar cansado, cabelo totalmente grisalho, rosto limpo sem barba e olhos castanhos escuros, nunca verdes.
+- Cada linha do título quebra de forma natural pela largura, com as linhas equilibradas entre si. Nada de uma linha cheia e outra com uma palavra só sobrando, se der para equilibrar.
 
-- Alberto tem cerca de 30 anos, barba curta e bem aparada, sem fios brancos, e é bem jovem.
+- O bloco de texto de cada card fica ajustado ao espaço livre dele, com respiro parecido em cima e embaixo. Espaçamento sobrando muito em cima ou muito embaixo é o erro mais cobrado. Se sobrar vazio embaixo, desça o bloco. Se apertar, suba e centralize. Ajuste card por card, porque cada card é único.
 
-- A capa do frete v8 é a referência de realismo: a primeira imagem ficou bem mais realista que a segunda. Siga sempre o realismo dela nas próximas capas, com pele natural, luz realista e cara de foto de verdade.
+## A capa, zona por zona
 
-- Varie a cor da camisa, a pose e o fundo em cada capa, e crie sempre um fundo diferente e criativo para o tema, com gradiente, luz e neon, e nunca use imagem crua da internet.
+- Pílula do tema no topo, verde-lima com texto preto em caixa alta, encostada na margem esquerda, por volta de 5 por cento do topo. Exemplo do frete: FRETE GRÁTIS • E-CONSUMIDOR 2027.
 
-- O post de imagem única usa a mesma estrutura de capa, com a pessoa grande e centralizada e o título embaixo.
+- Pessoa grande e centralizada, um pouquinho mais para trás para o fundo aparecer. Topo da cabeça por volta de 20 a 25 por cento da altura do card, queixo por volta de 40 por cento, corpo descendo e sumindo no escuro embaixo. A maior parte do card fica abaixo da cabeça.
 
-## Os cards internos
+- Fundo criado e tratado, diferente em cada post, ligado ao tema, com gradiente, luz e neon. No frete: rua ao entardecer, van amarela de entrega, caixas flutuando e neon. Nunca imagem crua da internet, nunca o mesmo lugar de outro post.
 
-- O título dos slides do meio fica mais acima, na parte de cima do card, maior e com destaque.
+- Degradê preto subindo de baixo, forte a partir de uns 65 por cento da altura, com o terço inferior bem escuro e livre. É degradê de leitura, não é sombra no texto.
 
-- Não mostre linha de progresso, número do card, indicador de passo, ícone ou selo do tema nos slides internos.
+- Título no terço inferior, um pouquinho abaixo do meio do card, começando por volta de 72 a 78 por cento da altura. Caixa alta, extrabold, grande, em 2 linhas sempre que der, alinhado à margem esquerda. Exemplo do frete: O FRETE ESTÁ MATANDO SUA VENDA, com FRETE em azul mais forte e o resto em branco.
 
-- Mantenha o subtítulo e o quadro com o número embaixo, e ajuste os espaçamentos depois de remover o resto.
+- Subtítulo logo abaixo do título, bem menor, peso médio, em 1 ou 2 linhas curtas. Exemplo do frete: Frete grátis virou o motivo nº 1 de compra no Brasil.
 
-- Centralize o bloco de título, subtítulo e quadro do número no espaço livre de cada card, com respiro parecido em cima e embaixo, e ajuste card por card, porque cada card é único.
+- Título e subtítulo sempre completos, nunca cortados, nunca cobrindo o rosto. Se a pessoa estiver segurando alguma coisa interessante, a mão e o objeto aparecem inteiros acima do título: suba a pessoa no enquadramento.
 
-- O último card volta ao estilo original, com Salve e Siga a Neo bem pequenininhos lá em cima, sem faixa embaixo, título um pouquinho menor e com peso de fonte maior, título e subtítulo mais centralizados, arte minimalista e bastante espaço de respiro.
+- Contraste é regra: o título nunca pode ficar difícil de enxergar sobre o fundo. Se o azul da palavra-chave não der para ler, troque para branco ou fortaleça o degradê escuro atrás do texto, até ler com clareza.
 
-- As palavras de destaque do último card ficam em branco, nunca em azul, e o último card não leva imagem, só o fundo verde-lima com os textos.
+- Sem logotipo da Neo, sem arroba e sem arrasta na capa. Só pílula, pessoa, título e subtítulo.
 
-- Salve e Siga a Neo aparecem só no último card.
+- O post de imagem única usa exatamente esta mesma estrutura de capa.
+
+## Os cards internos, zona por zona
+
+- Fundo azul-marinho escuro e liso. Pílula da seção no topo à direita, verde-lima com texto preto em caixa alta, por volta de 6 por cento do topo. Exemplos do frete: O DADO, O CUSTO, NA PRÁTICA.
+
+- Título mais acima, na parte de cima do card, começando por volta de 20 por cento do topo. Caixa alta, extrabold, grande e com destaque, em até 3 linhas equilibradas, alinhado à margem esquerda, com a palavra-chave em azul claro. Exemplos do frete: 44% × 40%, 59% ABANDONAM O CARRINHO, FRETE GRÁTIS COM MARGEM.
+
+- Texto de apoio abaixo do título, com um respiro curto e constante entre título e texto. Fonte regular ou média, bem menor que o título, altura de linha confortável, de 2 a 4 linhas curtas, com as palavras-chave em azul claro.
+
+- Quadro com o número embaixo do texto de apoio quando o número for a informação em si, com a explicação do que ele é e por que importa. Número só para encher o card ou decorar sai.
+
+- Rodapé na parte de baixo do card: à esquerda, logotipo circular da Neo, Neo Criativa e @neocriativa.digital embaixo; à direita, o botão vazado ARRASTA PRO LADO. O rodapé fica sempre no mesmo lugar, e o bloco de texto nunca encosta nele.
+
+- O bloco inteiro, título mais texto de apoio mais quadro do número, fica equilibrado no espaço livre entre a pílula do topo e o rodapé, com respiro parecido em cima e embaixo. Card com título colado no topo e um vazio enorme embaixo está errado. Card com texto apertado no rodapé também está errado.
+
+- Não mostre linha de progresso, número do card, indicador de passo, ícone ou selo do tema abaixo do título. Nada disso entra.
+
+- Salve e Siga a Neo não aparecem nos cards internos. Só no último card.
+
+## O último card, o que mais sai errado
+
+- Fundo verde-lima vivo e liso, sem imagem nenhuma. É o único card claro do carrossel.
+
+- Salve e Siga a Neo bem pequenininhos lá em cima, como no modelo original: Salve em pílula preta e Siga a Neo em pílula vazada com contorno preto. Sem faixa de Salve e Siga embaixo.
+
+- Sem pílula de palavra-chave ou de seção no último card. Nada de PRA VOCÊ ou similar.
+
+- Título em preto, extrabold, um pouquinho menor que o título dos cards internos, mas com peso de fonte maior. Título e subtítulo mais centralizados no card. Exemplo do frete: E NA SUA LOJA, O FRETE AJUDA OU ATRAPALHA?, em 3 linhas equilibradas.
+
+- Palavra de destaque do último card em branco, nunca em azul, porque azul no verde-lima fica feio. A última palavra-chave pode levar um fundo preto arredondado atrás, como um marca-texto invertido, para destacar.
+
+- Texto de apoio em preto, logo abaixo do título, curto, com a pergunta ao leitor e o convite para comentar.
+
+- Arte minimalista, com bastante espaço de respiro e sem ficar cheia de coisa. O bloco de título e texto fica centralizado na vertical, com respiro parecido em cima e embaixo. Último card com texto colado no topo e vazio embaixo está errado, e é o erro mais comum.
+
+- Rodapé só com o logotipo circular preto da Neo, Neo Criativa e o arroba. Sem arrasta, sem linha de fonte.
+
+## Quem aparece na capa
+
+- A pessoa nasce do tema: Paulo é o técnico, de Mercado Livre, nota fiscal, financeiro, margem, precificação, frete e logística. Alberto é o comercial, de IA, TikTok, novidades de tipos de vendas e live commerce. Tema genérico da marca: os dois fundadores. Tema de outra marca ou plataforma: a pessoa daquela marca, criada no mesmo estilo tratado.
+
+- Para gerar o Paulo, use a skill de imagem do Paulo. Para gerar o Alberto, use a skill de imagem do Alberto. O rosto nunca muda entre os posts, e a área de ajustes pode trocar a pessoa quando o usuário pedir.
 
 ## O texto é uma conversa
 
-- O carrossel não é título com descrição pequenininha, e sim uma conversa com quem lê, para entender rápido e bem.
+- O carrossel não é título com descrição pequenininha. É uma conversa com quem lê, para entender rápido e bem, falando direitinho com a pessoa.
 
-- Escreva os textos de apoio com 2 a 4 linhas curtas, falando com o leitor, com pergunta, exemplo e ligação entre os slides, e faça o mesmo na legenda.
+- Textos de apoio com 2 a 4 linhas curtas, falando com o leitor usando você, com pergunta, exemplo e ligação entre os slides. Vale para os slides e para a legenda.
 
-- O título da capa tem gatilho mental e informação, sem ser muito grande, e encaixa certinho no tema.
+- Título da capa com gatilho mental e informação: olhar o tema, entender a notícia e criar um ótimo título, sem ser muito grande, encaixando certinho.
 
-- Nunca coloque barra nos títulos e nunca coloque travessão nos subtítulos, textos e legendas, e use ponto, vírgula ou dois-pontos no lugar.
+- Nunca coloque barra nos títulos e nunca coloque travessão em subtítulo, texto, legenda ou qualquer parte. Use ponto, vírgula ou dois-pontos no lugar.
 
-- Os títulos quebram de linha pela largura, de forma natural.
+- Escreva no tom da pessoa certa: Paulo mais técnico e um pouco mais sério, Alberto mais solto e engraçado.
 
-- Escreva no tom da pessoa certa, com Paulo mais técnico e um pouco mais sério e Alberto mais solto e engraçado.
-
-## Os números e a quantidade de cards
-
-- Todo número no carrossel tem que ser a informação em si, com explicação específica do que ele é e por que importa. Número só para encher o card ou para decorar sai.
-
-- O carrossel não tem número fixo de cards: pode ter até 7. O que manda é a informação. Se ela estiver bem passada, fácil de entender o que é, por que e para que, funciona. Não é só botar card.
+- Conteúdo de topo de funil: a pessoa entende rapidamente do que se trata.
 
 ## A régua de relevância
 
 - Antes de criar ou indicar um carrossel, pergunte: essa informação é relevante, vai ajudar alguém e vai fazer o seller seguir a Neo?
 
-- Pense sempre na forma, na linguagem e no tipo de conteúdo, tudo com esse objetivo.
+- Pense sempre na forma, na linguagem e no tipo de conteúdo, tudo com esse objetivo, usando todo o conhecimento de vendas e de e-commerce.
 
-- Use todo o conhecimento de vendas e de e-commerce que você tem. Se o conteúdo não estiver nesse nível, melhore o texto ou nem indique.
+- Se o conteúdo não estiver nesse nível, melhore o texto ou nem indique. O objetivo é furar a bolha, com conteúdo relevante que aparece para quem ainda não segue a Neo.
 
-- O objetivo é furar a bolha: conteúdo relevante que explode e aparece para quem ainda não segue a Neo.
+## Legenda e SEO
 
-## SEO nas legendas
+- Legenda maior do que o costume, pensando em SEO, com mais conteúdo e de 3 a 5 palavras-chave encaixadas de forma natural na conversa, sem forçar e sem virar lista solta. Use a lista em `~/workspace/painel-v2-para-outra-conta/palavras-chave-seo-neo-criativa.md`.
 
-- Encaixe de 3 a 5 palavras-chave em cada legenda, de forma natural, sem forçar, conversando com quem lê.
+- De 3 a 5 hashtags por post, com as palavras-chave mais específicas do tema.
 
-- Use a lista de palavras-chave por tema em `~/workspace/painel-v2-para-outra-conta/palavras-chave-seo-neo-criativa.md`.
+- Nunca coloque a fonte na legenda. O texto é da Neo, não é cópia do que foi publicado. A fonte fica só no Radar e nos dados do painel.
 
-- Teste 3 a 5 hashtags por post, com as palavras-chave mais específicas do tema.
+- Feche com pergunta ao leitor, Salve este post e Siga @neocriativa.digital.
+
+- Quando o usuário selecionar LinkedIn, gere a versão com a capa como imagem única e todo o conteúdo reescrito em texto corrido, organizado e bonito. Nunca copie e cole os textos dos slides.
+
+## Conferência antes de entregar, card por card
+
+- Capa: rosto igual ao da referência, cabeça na zona certa, objeto na mão visível e inteiro, título completo e com contraste, subtítulo legível, terço inferior escuro e livre, pílula no topo, fundo diferente dos outros posts.
+
+- Cada card interno: título grande começando na zona certa, texto de apoio legível, bloco equilibrado com respiro parecido em cima e embaixo, margens iguais dos dois lados, rodapé no lugar, sem progresso, sem número de card, sem selo abaixo do título.
+
+- Último card: verde-lima sem imagem, Salve e Siga pequenininhos no topo, título preto centralizado com destaque em branco, bloco centralizado na vertical com respiro, sem pílula de seção, sem faixa embaixo.
+
+- Texto: conversa de verdade, número que é a informação em si com explicação, sem barra em título, sem travessão em lugar nenhum, arroba certo, legenda com SEO e sem fonte.
+
+- Se qualquer card estiver com espaçamento sobrando em cima ou embaixo, ajuste a posição do bloco antes de entregar. Não entregue para o usuário apontar o erro.
 
 ## Referências
 
-- Siga a especificação do modelo em `~/workspace/painel-v2-para-outra-conta/MODELO-CARROSSEL-NEO-CANVA.md`.
+- Especificação do modelo aprendido do Canva em `~/workspace/painel-v2-para-outra-conta/MODELO-CARROSSEL-NEO-CANVA.md`.
 
-- Siga as regras de marca em `~/workspace/painel-v2-para-outra-conta/IDENTIDADE.md`.
+- Regras de marca em `~/workspace/painel-v2-para-outra-conta/IDENTIDADE.md`.
 
-- Leia os perfis de aparência em `~/workspace/face-references/APARENCIA-PAULO.md` e `~/workspace/face-references/APARENCIA-ALBERTO.md` antes de recriar uma pessoa.
+- Skill de imagem do Paulo em `~/workspace/custom-skills/imagem-paulo/SKILL.md` e skill de imagem do Alberto em `~/workspace/custom-skills/imagem-alberto/SKILL.md`.
 
-- Use a skill de roteiros humanizados em `~/workspace/custom-skills/roteiros-humanizados/SKILL.md` quando for escrever ou revisar um roteiro de Reels.
+- Skill de roteiros humanizados em `~/workspace/custom-skills/roteiros-humanizados/SKILL.md` para roteiro de Reels.
 
 ## Available connectors
 
@@ -113,3 +163,21 @@
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
 - If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## Erro que não pode repetir: carrossel nascendo quebrado no painel
+
+- Carrossel criado a partir de ideia ou notícia já nasceu quebrado duas vezes em 11 dez 2026, o do Magalu e Shopee e o da nota fiscal 2027: título da capa em frase comum sem caixa alta, card interno sem título, texto interno de ângulo vazando para dentro do slide, título cortado com reticências, pílula PRA VOCÊ no último card e fonte escrita na legenda.
+
+- Texto de ângulo, resumo interno e instrução de trabalho nunca entram em slide nem em legenda. Slide só leva título, texto de apoio em conversa e palavra-chave da seção.
+
+- Todo card interno nasce com título. Card sem título está quebrado e precisa ser refeito antes de entregar.
+
+- Antes de dizer que um carrossel está pronto, leia os slides salvos um por um e confira contra esta skill: capa com pílula, título em caixa alta com palavra-chave em cor e subtítulo curto; internos com título, conversa e número explicado; último card sem pílula de seção, com pergunta; legenda em conversa, com SEO e sem fonte.
+
+## Anexar capa no painel sem quebrar a lista de Posts
+
+- Ao subir a capa com uploadphoto, o painel devolve um endereço de imagem. O código da foto sai decodificando esse endereço com ferramenta, nunca digitado de cabeça: em 11 dez 2026 um código digitado errado fez a lista de Posts falhar ao carregar e o carrossel sumiu da tela do usuário.
+
+- Depois de anexar ou trocar a capa, leia a lista de carrosséis de novo e confirme que ela carrega e que o carrossel está lá com a imagem nova, antes de dizer que está pronto.
+
+- Quando o rosto da capa estiver em dúvida, mande o preview da imagem no chat e espere o sim do usuário antes de trocar no painel.

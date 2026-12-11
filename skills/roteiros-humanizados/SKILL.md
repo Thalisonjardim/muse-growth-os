@@ -10,67 +10,85 @@
 
 - Leia a notícia inteira e entenda o tema antes de escrever qualquer linha.
 
-- Anote os fatos reais com fonte, número e data, e use só esses fatos no roteiro.
+- Anote os fatos reais com fonte, número e data, e use só esses fatos no roteiro. Nunca invente número, data, fonte ou fala de outra pessoa.
 
-- Nunca invente número, data, fonte ou fala de outra pessoa.
+- Passe na régua de relevância: a informação é relevante, vai ajudar alguém e vai fazer o seller seguir a Neo? Se não estiver nesse nível, melhore o ângulo ou nem indique o roteiro.
 
-- Escolha a pessoa certa pelo tema antes de escrever, porque o tom nasce da pessoa.
-
-- Paulo cobre o lado técnico, como Mercado Livre, nota fiscal, financeiro e margem, com tom mais sério e didático.
-
-- Alberto cobre o lado comercial, como IA, TikTok e novidades de vendas, com tom mais solto e engraçado.
+- Escolha a pessoa certa pelo tema antes de escrever, porque o tom nasce da pessoa. Paulo cobre o lado técnico, como Mercado Livre, nota fiscal, financeiro, margem, precificação e frete, com tom mais sério e didático. Alberto cobre o lado comercial, como IA, TikTok, novidades de vendas e live commerce, com tom mais solto e engraçado.
 
 ## Como humanizar a fala
 
-- Escreva como se falasse com uma pessoa só, e não com uma plateia.
+- Escreva como se falasse com uma pessoa só, e não com uma plateia. Fale com o leitor usando você, e faça perguntas no meio da fala.
 
-- Fale com o leitor usando você, e faça perguntas no meio da fala.
+- Use frases curtas e varie o tamanho das frases, como na fala real. Frase longa demais, que a pessoa não consegue falar de uma vez, quebra em duas.
 
-- Use frases curtas e varie o tamanho das frases, como na fala real.
+- Troque jargão corporativo por palavra simples e concreta. Se a palavra não sai numa conversa de verdade, ela não entra no roteiro.
 
-- Troque jargão corporativo por palavra simples e concreta.
+- Comece os blocos com ganchos de conversa, como pensa comigo, olha só ou deixa eu te mostrar, no tom da pessoa certa.
 
-- Comece os blocos com ganchos de conversa, como pensa comigo, olha só ou deixa eu te mostrar.
+- Coloque um exemplo concreto com número real sempre que o bloco tiver um dado, e explique o que o número é e por que ele importa para quem vende.
 
-- Coloque um exemplo concreto com número real sempre que o bloco tiver um dado.
+- Leia a fala em voz alta antes de entregar, e reescreva tudo que soar como texto de relatório, de notícia ou de legenda de post.
 
-- Leia a fala em voz alta antes de entregar, e reescreva tudo que soar como texto de relatório.
+- Nunca use barra em títulos e nunca use travessão em falas e textos. Use ponto, vírgula ou dois-pontos no lugar.
 
-- Nunca use barra em títulos e nunca use travessão em falas e textos, e use ponto, vírgula ou dois pontos no lugar.
+## Estrutura e tempo
 
-## Estrutura do roteiro
+- Roteiro de 60 a 90 segundos, com o tempo de cada bloco marcado e somando o total no fim.
 
-- Faça o roteiro com 60 a 90 segundos, e marque o tempo de cada bloco.
+- Conte cerca de 150 palavras faladas por minuto. Um roteiro de 75 segundos tem por volta de 185 palavras de fala. Confira a soma antes de entregar: roteiro que estoura o tempo na gravação é roteiro errado.
 
-- Abra com o gancho nos 3 primeiros segundos, com a informação mais forte e um gatilho mental.
+- Gancho nos 3 primeiros segundos, com a informação mais forte e um gatilho mental. Quem não entende nos 3 primeiros segundos, passa o dedo.
 
-- Siga com o contexto, depois com o que muda na prática, depois com o que fazer agora, e feche com uma pergunta ao leitor.
+- Depois do gancho: contexto rápido do que aconteceu, o que muda na prática para quem vende, o que fazer agora, e fechamento com pergunta ao leitor, como no último card do carrossel.
 
-- Escreva cada bloco com fala completa, palavras de ênfase, texto que entra na tela e orientação de edição.
+- Cada bloco tem quatro partes, sempre separadas: a fala completa, as palavras de ênfase, o texto que entra na tela e a orientação de edição.
 
-- Deixe o texto de tela curto, com só a ideia chave do bloco, e nunca repita a fala inteira na tela.
+- Texto de tela curto, só com a ideia chave do bloco, nunca a fala inteira repetida na tela. Número na tela é o número que importa, grande e legível.
 
-- Conte cerca de 150 palavras faladas por minuto, e confira a soma no fim.
-
-- Feche com a pergunta ao leitor, como no slide final do carrossel.
+- Edição com direção de verdade: corte, pausa, zoom, B-roll ou print, dizendo em que momento entra. Nada de orientação genérica.
 
 ## Como apresentar o roteiro
 
-- Entregue o roteiro no formato de blocos com tempo, e deixe o gancho em destaque no topo.
+- O roteiro abre completo, com título e legenda prontos e organizados, e diz para quem ele é ideal e em qual tom foi escrito.
 
-- Deixe a fala em texto grande e legível, e o texto de tela visualmente distinto, em chip ou quadro separado, sem se misturar com a fala.
+- Gancho em destaque no topo, separado do resto.
 
-- Deixe a edição menor e discreta, e o tempo de cada bloco visível.
+- FALA em texto grande e legível, porque é o que a pessoa lê para gravar. NA TELA visualmente distinto, em chip ou quadro separado, sem se misturar com a fala. EDIÇÃO menor e discreta. Tempo de cada bloco visível.
 
-- Inclua título e legenda prontos e organizados junto com o roteiro, e um botão de copiar tudo quando houver interface.
+- Nada de fala, texto de tela e direção no mesmo parágrafo corrido. Quem grava precisa bater o olho e saber o que falar, o que aparece na tela e como edita, sem caçar no meio do texto.
 
-- Diga para quem o roteiro é ideal e em qual tom ele foi escrito.
+- Sem caixinha de preview como se fosse vídeo. Não há vídeo ainda, só o texto do roteiro organizado. Na Esteira, o card não mostra o texto do roteiro: o roteiro completo aparece só ao abrir o card.
+
+- Com opção de copiar o roteiro inteiro de uma vez só, quando houver interface.
+
+## Legenda do reel
+
+- Legenda maior do que o costume, pensando em SEO, com de 3 a 5 palavras-chave encaixadas de forma natural na conversa e de 3 a 5 hashtags específicas do tema.
+
+- Nunca coloque a fonte na legenda. A fonte fica no Radar e nos dados do painel.
+
+- Feche com pergunta fácil de responder, que a pessoa responda em uma frase.
+
+## Conferência antes de entregar
+
+- A fala soa como gente falando, lida em voz alta, no tom da pessoa certa?
+
+- O gancho segura nos 3 primeiros segundos e o fechamento tem pergunta?
+
+- O tempo soma entre 60 e 90 segundos, com cerca de 150 palavras por minuto?
+
+- Cada bloco tem fala, ênfase, tela e edição separados e legíveis?
+
+- Os números são reais, com explicação do que são e por que importam, sem número inventado?
+
+- Sem barra em título, sem travessão em lugar nenhum, legenda com SEO e sem fonte?
 
 ## Exemplo de referência
 
 - Siga o padrão do roteiro exemplo da CIDE-Digital em `~/workspace/painel-v2-para-outra-conta/roteiro-exemplo-cide-60-90s.md`, com 75 segundos, blocos com tempo, fala, ênfase, tela e edição.
 
-- Siga também as regras de marca e de texto em `~/workspace/painel-v2-para-outra-conta/MODELO-CARROSSEL-NEO-CANVA.md`.
+- Siga também as regras de marca e de texto em `~/workspace/painel-v2-para-outra-conta/MODELO-CARROSSEL-NEO-CANVA.md` e a skill de carrossel em `~/workspace/custom-skills/carrossel-neo/SKILL.md`.
 
 ## Available connectors
 
