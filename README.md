@@ -41,6 +41,31 @@ Este projeto faz parte do meu trabalho com tecnologia, IA e automação na **Sec
 - **Operação dentro do painel:** pesquisas, atualizações, geração de conteúdo e acompanhamento de erros sem precisar voltar ao chat a cada tarefa.
 - **Instalação no-code:** qualquer pessoa que utilize a Muse pode solicitar a montagem do seu painel, sem terminal, servidor ou código.
 
+## O que já funciona hoje
+
+Estas funcionalidades já estão no painel de referência e fazem parte da especificação deste pacote. Na sua instalação, cada conexão é validada na sua conta antes de ser considerada ativa.
+
+- **Publicação direta no Instagram, no Facebook e no Threads**, pelos conectores da própria Muse, sem agendador e sem custo de ferramenta. Essas redes nunca passam por ferramenta externa.
+- **TikTok e X por agendador gratuito** (Buffer no plano free): o TikTok recebe a versão vertical 1080 × 1920 de cada slide, e o X recebe capa, título, descrição rápida e o link do post no seu site.
+- **LinkedIn e YouTube por agendador gratuito** (WoopSocial no plano free): o LinkedIn recebe capa e texto próprio, e o YouTube recebe o vídeo curto.
+- **Seção MCP e APIs na aba Conectores:** conecte servidores MCP e APIs de outras ferramentas, com estado real e botões Conectar e Desconectar funcionando dentro do painel.
+- **WordPress nos dois tipos:** WordPress.com, com servidor MCP embutido e login OAuth, sem plugin; e WordPress na sua hospedagem, pelo plugin oficial gratuito MCP Adapter ou senha de aplicativo.
+- **Outras IAs conectáveis:** OpenRouter, com uma chave só para muitos modelos, ou as chaves diretas da OpenAI, Anthropic e Google Gemini, usando os seus próprios tokens.
+- **Novo conector:** adicione outro serviço escolhendo o tipo, servidor MCP, chave de API ou OAuth, com nome e endereço. A credencial entra só na página segura da Muse, nunca na tela do painel.
+- **Aprovações sem bagunça:** a fila mostra só o post pronto aguardando aprovação, com slides e legenda completos. Ideias, notícias e rascunhos vivem nas suas próprias abas.
+- **Tudo dentro do painel:** conectar, desconectar, pesquisar, gerar, aprovar e publicar clicando na interface, com o resultado ou o erro na própria aba. Nada volta para a conversa.
+- **Story com link, redes faltantes e histórico por rede:** publique depois nas redes que ficaram de fora, no formato certo de cada uma, sem duplicar o que já saiu.
+
+## Para quem é: comece sem gastar, ou reduza o que já gasta
+
+O Muse Growth OS foi pensado para os dois lados.
+
+**Para quem não quer gastar nada ainda.** Você organiza e publica nas redes sociais sem pagar ferramenta de agendamento: Instagram, Facebook e Threads saem direto pela Muse, e as redes fora da Meta entram pelos planos gratuitos dos agendadores. O custo dessa combinação é zero. A contrapartida honesta são as limitações dos planos gratuitos nas redes que não são da Meta, como número de contas conectadas e fila de posts agendados. Para quem está começando, isso costuma ser mais do que suficiente, e os limites estão documentados em [PLANOS-GRATUITOS-E-LIMITES.md](PLANOS-GRATUITOS-E-LIMITES.md).
+
+**Para quem já gasta, ou quer reduzir custos.** Se você já paga mLabs ou outro agendador, pode conectar o seu serviço atual e continuar usando o que já tem, agora com a inteligência da Muse por cima: radar, curadoria, criação, aprovação e análise em um lugar só. E pode migrar rede por rede para as rotas gratuitas, cortando a mensalidade onde ela não faz mais sentido, sem perder a organização da operação.
+
+**Para qualquer pessoa que queira organizar o marketing e a comunicação**, da própria empresa, do negócio local, do perfil profissional ou da agência. Mesmo sendo um modelo simples de instalar, ele já entrega uma operação profissional: pauta, criação, aprovação, publicação multicanal e leitura de resultados, sem precisar montar essa estrutura do zero nem contratar várias ferramentas.
+
 ## Um único ambiente. Não uma coleção de dashboards.
 
 O Muse Growth OS conecta os módulos entre si. A notícia descoberta no Radar pode entrar na curadoria, virar uma ideia, gerar um carrossel, seguir para aprovação, ganhar uma versão para LinkedIn, virar um artigo de blog e alimentar a distribuição para redes e Telegram. Quando o conteúdo publicado for notícia relevante da semana, ele também pode compor a newsletter.
@@ -87,7 +112,7 @@ flowchart TD
 | Módulo | O que você ganha |
 | --- | --- |
 | **Analytics** | Entenda sua performance, compare concorrentes e descubra o que funciona. |
-| **Aprovações** | Controle editorial: revise, ajuste, aprove ou descarte antes de publicar. |
+| **Aprovações** | Controle editorial: só o post pronto aguardando aprovação, revise e aprove em um botão. |
 | **Ideias** | Um banco inteligente de pautas, ganchos, referências e sugestões de conteúdo. |
 | **Busca de Virais** | Encontre posts de alto desempenho e transforme referências em novas abordagens. |
 | **Posts** | Crie, edite, visualize, exporte e distribua conteúdos completos. |
@@ -205,7 +230,7 @@ A integração bidirecional com ClickUp prevê escolher a lista de origem das id
 
 Aprove seu material, selecione as redes, ajuste as marcações e escolha publicar agora ou agendar.
 
-Instagram e Facebook utilizam os recursos nativos da Muse. Para expandir a distribuição a TikTok, LinkedIn, YouTube e outras redes externas, conecte um agendador compatível. O conteúdo é adaptado para cada canal; por exemplo, o LinkedIn recebe sua própria versão em prosa e imagem de capa.
+Instagram, Facebook e Threads utilizam os recursos nativos da Muse e publicam direto, nunca pelo agendador. Para expandir a distribuição a TikTok, X, LinkedIn, YouTube e outras redes externas, conecte um agendador compatível, inclusive nos planos gratuitos. O conteúdo é adaptado para cada canal: o LinkedIn recebe sua própria versão em prosa e imagem de capa, o TikTok recebe a versão vertical 1080 × 1920 de cada slide, e o X recebe capa, título, descrição rápida e o link do post no seu site.
 
 O painel registra os estados de publicação e links retornados pelas plataformas, sem confundir materiais pendentes com conteúdos publicados.
 
@@ -304,11 +329,13 @@ A interface possui tema claro e escuro, navegação adaptada ao celular, cards e
 
 ### 12 — Aprovação e gestão completa de materiais
 
-Uma fila central reúne os conteúdos que precisam de decisão. Abra o detalhe, confira a pesquisa e a fonte, revise os criativos, edite a legenda e a versão LinkedIn, aprove, descarte ou cancele. As publicações aprovadas seguem para o fluxo de distribuição; as ideias podem virar posts ou roteiros. O painel mantém os estados de geração, rascunho, pronto, descartado e publicado, além dos registros de envio.
+Uma fila central só com o que está pronto para decisão: post finalizado, com todos os slides e a legenda completa, aguardando aprovação. Abra o detalhe, confira a pesquisa e a fonte, revise os criativos, edite a legenda e a versão LinkedIn, aprove em um botão, descarte ou cancele. Ideias, notícias do Radar, roteiros da Esteira e rascunhos não entram nessa fila, cada um vive na sua aba. As publicações aprovadas seguem para o fluxo de distribuição, e o painel mantém os estados de geração, rascunho, pronto, descartado e publicado, além dos registros de envio.
 
 ### 13 — Conectores e expansão
 
-Acompanhe em uma única aba o que está conectado, o que pode ser conectado e o que está pendente. Cada conector explica o que faz, para que serve e como o painel funciona sem ele. Utilize as conexões nativas da Muse como base; adicione somente as ferramentas de que precisa. As credenciais ficam nos fluxos seguros da plataforma, não nos arquivos do projeto nem expostas no dashboard.
+Acompanhe em uma única aba o que está conectado, o que pode ser conectado e o que está pendente. Cada conector explica o que faz, para que serve e como o painel funciona sem ele. Conectado mostra o botão Desconectar e desconectado mostra Conectar, e os dois funcionam clicando dentro do painel, abrindo o fluxo seguro da Muse direto do botão. Utilize as conexões nativas da Muse como base; adicione somente as ferramentas de que precisa. As credenciais ficam nos fluxos seguros da plataforma, não nos arquivos do projeto nem expostas no dashboard.
+
+A seção **MCP e APIs** reúne as conexões de servidor MCP e de API: o WordPress nos dois tipos, WordPress.com com MCP embutido e OAuth ou WordPress na sua hospedagem pelo plugin oficial gratuito MCP Adapter, as **Outras IAs** conectáveis, OpenRouter ou as chaves diretas da OpenAI, Anthropic e Google Gemini, e o espaço **Novo conector** para adicionar outro serviço por tipo, nome e endereço. Quando um serviço ainda precisa de configuração do lado da Muse, o card fica como aguardando configuração, sem fingir que conectou.
 
 ## Instale em 3 passos
 
@@ -433,6 +460,10 @@ Turn Muse into one personalized workspace for Instagram analytics, competitive i
 Customize your logo, colors, fonts, rules, integrations and automation schedules. Refresh analytics and news searches on demand. Publish with Instagram tagging and supported collaboration options, TikTok automatic music through a compatible scheduler, Stories with links, and per-channel publication history. One workspace instead of disconnected AI dashboards.
 
 **No code. No server. No mandatory external scheduler.** Download the repository, upload the files to Muse and ask it to install and personalize your dashboard. Use native Meta capabilities and expand with optional integrations including Canva, ClickUp, WordPress, Telegram and social media schedulers.
+
+**What already works:** direct publishing to Instagram, Facebook and Threads through Muse's own connectors; TikTok and X through a free scheduler plan, with vertical 1080 × 1920 slides for TikTok; LinkedIn and YouTube through a free scheduler plan; an MCP and APIs section in the Connectors tab, with WordPress in both flavors (WordPress.com with its built-in MCP server and OAuth, or self-hosted WordPress through the free official MCP Adapter plugin), other connectable AIs (OpenRouter, or direct OpenAI, Anthropic and Google Gemini keys), and a New connector space for additional services. Approvals shows only finished posts waiting for approval, and everything runs inside the panel.
+
+**Built for both sides.** Start without spending anything: Meta networks publish directly through Muse and the other networks ride free scheduler plans, with the honest trade-off of free-plan limits outside Meta. Or, if you already pay for a scheduler such as mLabs, connect the service you already have and add Muse's intelligence on top, migrating network by network to the free routes to cut costs where the subscription no longer makes sense. For anyone who wants to organize their marketing and communication professionally, even a simple model like this already delivers a real operation.
 
 The package includes 13 modules, customizable prompts and reusable skills. Some integrations are under development and require setup and validation. This is an independent community project, not an official Meta product.
 
