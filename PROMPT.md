@@ -76,6 +76,7 @@ Cada aba tem, lá em cima, uma descrição rápida do que a aba faz e do que dá
 - A publicação vai só para as redes marcadas, pelo agendador configurado para as redes fora da Meta, e direto pela Muse para Instagram e Facebook. Todos os slides do carrossel são renderizados como PNG em 1080 por 1350 e enviados em ordem.
 - LinkedIn recebe sempre o carrossel como uma única imagem de capa, com todo o conteúdo reescrito em prosa organizada. Nunca carrossel e nunca texto copiado dos slides. A versão em prosa fica salva no carrossel e pode ser editada.
 - TikTok, imagem ou carrossel, sempre oferece música automática no agendador.
+- TikTok recebe versão vertical própria: para carrossel ou imagem única, gerar a versão 1080 por 1920 (9:16) de cada slide, fundo preto com o slide centralizado, e publicar como carrossel de fotos. Nunca subir no TikTok os slides originais 1080 por 1350. Quando houver vídeo, vai o vídeo. Vale igual no fluxo principal e ao publicar depois nas redes que faltaram: rede faltante recebe o mesmo formato da rede, nunca a imagem de outra rede.
 - Depois de publicado ou agendado, o post sai da fila de Aprovações e fica registrado com dia e hora da publicação, redes e link da publicação, quando o agendador devolver o link.
 
 ## 8. Modelo de carrossel
