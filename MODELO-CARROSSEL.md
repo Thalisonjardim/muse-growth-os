@@ -34,7 +34,7 @@ Modelo personalizável de carrossel. Substitua cores, textos, pessoas e elemento
 - Topo: pílula com a seção do card, em caixa alta. Exemplo ilustrativo: "O DADO", "NA PRÁTICA".
 - Manchete branca grande, com palavra-chave em azul claro. Título mais acima, na parte de cima do card, maior e com destaque.
 - Texto de apoio branco, regular, em 3 a 4 linhas.
-- Fonte da informação em cinza bem pequeno, acima do rodapé.
+- Sem linha de fonte no slide nem na legenda: a fonte fica só no Radar e nos dados do painel.
 - Rodapé: à esquerda, logotipo circular da marca, nome da marca em branco e negrito e o arroba em cinza logo abaixo. À direita, botão-pílula vazado com o texto "ARRASTA PRO LADO" em caixa alta.
 - Não mostre linha de progresso, número do card, indicador de passo, ícone ou selo do tema nos slides internos.
 - Mantenha o subtítulo e o quadro com o número embaixo, e ajuste os espaçamentos depois de remover o resto.
@@ -56,6 +56,17 @@ Modelo personalizável de carrossel. Substitua cores, textos, pessoas e elemento
 - Texto de apoio preto, regular, logo abaixo, com pergunta ao leitor.
 - Rodapé: à esquerda, logotipo circular da marca, nome da marca em preto e negrito e o arroba em preto logo abaixo.
 - Sem "ARRASTA PRO LADO" nem linha de fonte. É o slide final, de chamada para comentários.
+
+## Tamanho da fonte pelo espaço
+
+- O tamanho do texto se mede pelo espaço da caixa dele no layout, nunca pela quantidade de palavras. Medir o texto renderizado na largura útil entre as margens e na altura da zona do bloco.
+- Se não couber, a fonte desce passo a passo até o texto inteiro caber, sem corte e sem reticências. Exemplo na escala da prévia: 30px descendo para 16px se for o tamanho que cabe, mesma proporção no PNG final e na versão vertical do TikTok.
+- Vale para capa, internos, último card e quadro do número. Se nem no mínimo legível couber, encurtar a escrita.
+
+## A marca ajuda o público, sempre
+
+- Todo conteúdo mostra o erro ou a oportunidade de quem lê e a ajuda concreta da marca ligada ao tema. Notícia nunca é só notícia e nada de frase genérica.
+- Ferramenta gratuita da marca ligada ao tema, como calculadora de preços, entra em uma linha natural, sem virar anúncio.
 
 ## O texto é uma conversa
 

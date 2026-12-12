@@ -181,3 +181,9 @@
 - Depois de anexar ou trocar a capa, leia a lista de carrosséis de novo e confirme que ela carrega e que o carrossel está lá com a imagem nova, antes de dizer que está pronto.
 
 - Quando o rosto da capa estiver em dúvida, mande o preview da imagem no chat e espere o sim do usuário antes de trocar no painel.
+
+## Fonte pelo espaço e marca que ajuda, sempre
+
+- Ajuste de fonte pelo espaço, nunca por contagem de palavras: medir o texto renderizado dentro da caixa dele, largura útil entre as margens e altura da zona do bloco. Se não couber, a fonte desce passo a passo até o texto inteiro caber, sem corte e sem reticências. Exemplo na escala da prévia: 30px descendo para 16px se for o tamanho que cabe, mesma proporção no PNG final e na versão vertical do TikTok. Se nem no mínimo legível couber, encurtar a escrita.
+- Todo carrossel, imagem única, roteiro e legenda carrega a ideia de que a marca ajuda o público: mostrar o erro ou a oportunidade de quem lê e a ajuda concreta da marca ligada ao tema, sem frase genérica. Notícia nunca é só notícia. Ferramenta gratuita da marca ligada ao tema entra em uma linha natural, sem virar anúncio.
+- Criação a partir de notícia ou ideia nunca copia resumo, detalhe, porquê ou ângulo interno para dentro dos slides ou da legenda. O carrossel nasce escrito no modelo, com título curto com gatilho, cards internos com título e conversa, último card sem pílula de seção e legenda sem fonte.
