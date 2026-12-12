@@ -356,7 +356,7 @@ O objetivo é que qualquer pessoa, mesmo sem conhecimento técnico, consiga mont
 | Instagram / Facebook | Analytics, conteúdo e publicação nativa. |
 | Meta Ads | Inteligência de mídia paga. |
 | Canva | Criação visual, referências, edição e apoio à produção. |
-| mLabs / WoopSocial | Agendamento e publicação em redes externas à Meta. |
+| WoopSocial / Buffer | Agendamento e publicação nas redes externas à Meta, com planos gratuitos. |
 | ClickUp / Trello | Gestão de tarefas, ideias, roteiros e esteira. |
 | WordPress | Publicação de artigos no blog. |
 | Gmail / Outlook / outros | Distribuição da newsletter. |
@@ -365,6 +365,18 @@ O objetivo é que qualquer pessoa, mesmo sem conhecimento técnico, consiga mont
 | APIs / MCP | Integração com serviços adicionais compatíveis. |
 
 Nenhum desses serviços externos é obrigatório para instalar o painel. Use a conexão nativa da Muse como base e expanda conforme o seu negócio, escolhendo opções gratuitas ou pagas. O WoopSocial é uma alternativa com plano gratuito, sujeito aos limites do provedor; o mLabs não é uma dependência do projeto.
+
+## Comece de graça: planos gratuitos e limites
+
+Este dashboard também foi pensado para quem está começando nas redes sociais e não quer pagar uma ferramenta de agendamento logo de cara. Ferramentas como a mLabs são boas, mas são pagas (R$ 29,90 a R$ 49,90 por mês por marca, sem plano gratuito) — e para quem está começando, esse custo pesa antes de a rede social dar qualquer retorno.
+
+A combinação gratuita recomendada é publicar direto onde a API da rede é gratuita e generosa, e usar os planos gratuitos das ferramentas só onde elas resolvem um problema real:
+
+- **Instagram, Facebook e Threads:** publicação direta pelos conectores da Muse, sem ferramenta terceira.
+- **LinkedIn e YouTube:** WoopSocial no plano gratuito (2 contas, posts ilimitados; YouTube com limite prático de 1 vídeo/dia).
+- **TikTok e X:** Buffer no plano gratuito (3 canais, fila de 10 posts agendados por canal).
+
+O custo dessa combinação é zero. Os limites de cada caminho — contas, fila, créditos do X, cotas diárias de cada rede e o que cada plano pago libera para publicar mais — estão documentados em [PLANOS-GRATUITOS-E-LIMITES.md](PLANOS-GRATUITOS-E-LIMITES.md), com fontes e data de consulta. Você só passa a pagar quando o volume ou o número de contas justificar.
 
 ## Documentação
 
@@ -376,6 +388,7 @@ Nenhum desses serviços externos é obrigatório para instalar o painel. Use a c
 | [MODELO-CARROSSEL.md](MODELO-CARROSSEL.md) | Modelo de produção visual. |
 | [PALAVRAS-CHAVE-SEO.md](PALAVRAS-CHAVE-SEO.md) | Direcionamento editorial e SEO. |
 | [ESQUEMA-DADOS.md](ESQUEMA-DADOS.md) | Estrutura de dados e estados do painel. |
+| [PLANOS-GRATUITOS-E-LIMITES.md](PLANOS-GRATUITOS-E-LIMITES.md) | Planos gratuitos, limites de publicação e como publicar mais. |
 | [skills/](skills/) | Skills de carrosséis e roteiros humanizados. |
 | [conectores/](conectores/) | Guias de conexão e integração. |
 | [LEIA-ME.md](LEIA-ME.md) | Guia rápido de instalação. |
