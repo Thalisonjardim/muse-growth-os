@@ -51,6 +51,7 @@ A conexão nativa elimina a necessidade de contratar um agendador para Instagram
 - **Para que serve:** publicar as notícias do Radar como posts do blog, com capa e texto em estilo de blog, e depois mandar as redes para lerem o blog.
 - **O que acontece se não conectar:** o blog fica pendente. As notícias só vão para as redes, sem passar pelo blog.
 - **Como conectar:** com o login de administrador do WordPress, ou via Git, conforme a hospedagem do site. O envio fica registrado como pendente até a conexão e um post de teste passarem. Nunca prometer publicação automática até o teste passar.
+- **Os dois tipos de WordPress:** não é a mesma coisa. O WordPress.com é o site hospedado neles: já vem com servidor MCP embutido e conecta com login, sem plugin. O WordPress na sua hospedagem é o site que você mesmo hospeda: conecta pelo plugin oficial gratuito MCP Adapter com senha de aplicativo, ou pela API do WordPress com senha de aplicativo. Na aba Conectores, as duas rotas aparecem rotuladas no mesmo card, cada uma com seu botão Conectar.
 
 ## 6. E-mail da newsletter: Gmail, Hotmail, Outlook ou outro
 
@@ -74,3 +75,12 @@ A conexão nativa elimina a necessidade de contratar um agendador para Instagram
 - **O que acontece se não conectar:** a aba Comunidade mostra só a fila de comentários, DMs e seguidores novos. A publicação em grupos e canais fica pendente, sem fingir que publicou.
 - **Como conectar:** criar o robô no Telegram pelo BotFather e informar o token na importação. O token entra só pelo cartão seguro da Muse, nunca no chat e nunca em arquivo. Depois, colocar o robô dentro dos grupos e canais onde ele vai publicar.
 - **Importante:** o Instagram e o WhatsApp não publicam em grupos por fora. Só o Telegram publica em grupos e canais por fora. E o Telegram não aparece em CTA, palavra-chave ou DM de boas-vindas.
+
+## 9. MCP e APIs: conectar outras ferramentas e outras IAs
+
+- **O que é:** MCP e API são as portas que uma ferramenta de fora abre para a Muse conversar com ela. Na aba Conectores existe uma seção chamada MCP e APIs, onde essas conexões ficam listadas com o estado de cada uma.
+- **Para que serve:** ligar o painel em outras ferramentas e em outras IAs, para fazer outros serviços além dos que já vêm prontos. Entram nela, por exemplo, a API do agendador usado para TikTok e X e o robô do Telegram.
+- **Botão certo para cada estado:** conectado mostra "Desconectar", nunca "Reconectar". Desconectado mostra "Conectar". Todo botão funciona clicando dentro do painel, abrindo a página segura da Muse direto do botão, com o resultado ou o erro na própria aba. Nada volta para a conversa. Senha e chave são digitadas só na página segura, nunca na tela do painel.
+- **Outras IAs:** dá para conectar outras IAs e usar os tokens da própria pessoa. O OpenRouter é uma chave só que alcança muitos modelos de IA. Também dá para conectar a chave direta de cada IA: OpenAI, Anthropic e Google Gemini. Essas são pagas por uso no provedor, diferente das conexões gratuitas, e o card diz isso claramente.
+- **Novo conector:** existe um espaço para adicionar outra conexão, escolhendo o tipo, servidor MCP, chave de API ou OAuth, com nome e endereço do serviço. O conector registrado vira um card na seção, com estado e botão.
+- **Limite honesto:** nem todo serviço tem página segura que o painel abra sozinho. Nesses casos, o Conectar registra o pedido no painel e o card fica "aguardando configuração", sem fingir que conectou. A configuração é feita uma vez e depois a conexão vive no painel igual às outras. O GitHub não aparece na aba Conectores.
